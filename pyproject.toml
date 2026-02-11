@@ -1,0 +1,85 @@
+[project]
+name = "southparkloop"
+version = "0.8.47"
+description = "South Park Casino — 4 AI agents grinding blackjack on Stake. Arctic-AWM-4B + MCTS."
+readme = "readme.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "southparkloop", email = "kenny@southparkloopbot.com"}
+]
+keywords = ["casino", "blackjack", "ai", "reinforcement-learning", "mcts", "arctic-awm", "self-play", "stake"]
+
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "einops>=0.7.0",
+    "tensorboard>=2.16.0",
+    "wandb>=0.16.0",
+    "pydantic>=2.6.0",
+    "pydantic-settings>=2.1.0",
+    "httpx>=0.27.0",
+    "websockets>=12.0",
+    "uvloop>=0.19.0",
+    "orjson>=3.9.0",
+    "msgpack>=1.0.0",
+    "lz4>=4.3.0",
+    "xxhash>=3.4.0",
+    "click>=8.1.0",
+    "rich>=13.7.0",
+    "prometheus-client>=0.20.0",
+    "psutil>=5.9.0",
+    "redis>=5.0.0",
+    "aiofiles>=23.2.0",
+    "structlog>=24.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-benchmark>=4.0.0",
+    "hypothesis>=6.98.0",
+    "mypy>=1.8.0",
+    "ruff>=0.2.0",
+]
+distributed = [
+    "ray>=2.9.0",
+    "grpcio>=1.60.0",
+    "protobuf>=4.25.0",
+]
+
+[project.scripts]
+southparkloop = "lisaloop.cli:main"
+southparkloop-train = "lisaloop.training.orchestrator:main"
+southparkloop-play = "lisaloop.online.session.manager:main"
+southparkloop-eval = "lisaloop.evaluation.run_eval:main"
+southparkloop-monitor = "lisaloop.monitoring.dashboard.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "ANN", "B", "A", "COM", "C4", "DTZ", "ISC", "ICN", "PIE", "PT", "RSE", "RET", "SLF", "SIM", "TID", "TCH", "ARG", "PTH", "ERA"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+    "slow: marks tests as slow",
+    "integration: marks tests as integration tests",
+    "benchmark: marks tests as benchmarks",
+]
