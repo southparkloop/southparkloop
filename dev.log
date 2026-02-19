@@ -1,0 +1,2625 @@
+# Lisa Loop Development Log
+2024-02-13T14:49:18 - fix policy head
+2024-02-13T17:54:41 - stability improvements
+2024-02-13T09:10:19 - update docs
+2024-02-13T10:34:02 - update search depth
+2024-02-13T23:31:43 - stability improvements
+2024-02-13T23:51:16 - improve strategy computation
+2024-02-13T20:34:07 - improve self-play speed
+2024-02-14T14:43:42 - add logging
+2024-02-14T11:52:52 - fix tensor shapes
+2024-02-14T11:56:44 - add tests
+2024-02-14T23:31:20 - update config
+2024-02-14T09:07:58 - update hand formatting
+2024-02-14T21:19:43 - refactor game loop
+2024-02-15T23:42:27 - add hand analysis
+2024-02-15T20:30:43 - improve postflop play
+2024-02-15T11:13:26 - update config
+2024-02-16T14:35:08 - bug fixes
+2024-02-16T21:11:34 - optimize memory usage
+2024-02-16T19:46:19 - update requirements
+2024-02-16T21:28:23 - fix checkpoint loading
+2024-02-17T22:38:13 - fix distributed training sync
+2024-02-17T22:38:59 - add hand analysis
+2024-02-17T10:59:02 - update raise logic
+2024-02-18T11:52:46 - refactor utils
+2024-02-18T10:38:29 - fix UCB formula
+2024-02-18T10:30:41 - fix tensor shapes
+2024-02-18T12:17:41 - fix gradient clipping
+2024-02-19T22:38:50 - add logging
+2024-02-19T10:43:08 - add logging
+2024-02-19T10:22:54 - add data augmentation
+2024-02-20T11:53:12 - update dirichlet noise
+2024-02-20T15:35:24 - improve postflop play
+2024-02-20T16:49:43 - improve opponent modeling
+2024-02-22T22:17:33 - fix poker platform integration
+2024-02-22T19:44:53 - improve inference speed
+2024-02-23T23:16:22 - fix leak detection
+2024-02-23T12:58:55 - fix hand evaluation bug
+2024-02-23T13:24:55 - update dependencies
+2024-02-23T13:17:30 - fix checkpoint loading
+2024-02-24T18:17:18 - improve GTO convergence
+2024-02-24T15:57:51 - update range analysis
+2024-02-24T09:06:41 - refactor encoding module
+2024-02-25T16:06:30 - fix gradient clipping
+2024-02-25T16:55:26 - add arena evaluation
+2024-02-25T09:41:32 - tune hyperparameters
+2024-02-26T09:23:59 - fix all-in detection
+2024-02-26T23:48:31 - update self-play worker
+2024-02-26T21:47:14 - update self-play worker
+2024-02-26T14:33:39 - add bluff frequency tuning
+2024-02-27T19:02:05 - improve neural network
+2024-02-27T11:52:16 - add replay buffer
+2024-02-28T18:16:58 - fix poker platform integration
+2024-02-28T16:23:21 - add preflop range support
+2024-02-28T17:06:17 - improve pruning
+2024-02-28T11:03:39 - update requirements
+2024-02-28T22:50:40 - update dirichlet noise
+2024-02-28T10:12:28 - update range analysis
+2024-02-28T09:45:13 - fix tensor shapes
+2024-02-29T17:33:45 - refactor trainer
+2024-02-29T09:06:49 - refactor network architecture
+2024-03-01T09:13:35 - update value network
+2024-03-01T09:30:42 - fix policy head
+2024-03-02T14:06:25 - update hand formatting
+2024-03-02T17:38:38 - improve postflop play
+2024-03-02T16:27:58 - improve session management
+2024-03-02T21:46:32 - improve MCCFR iterations
+2024-03-03T22:57:15 - improve training stability
+2024-03-03T21:41:06 - fix bankroll tracking
+2024-03-03T19:21:29 - update search depth
+2024-03-04T23:08:12 - update hand formatting
+2024-03-04T21:15:53 - update API calls
+2024-03-04T10:55:39 - update hand formatting
+2024-03-04T15:07:34 - fix gradient clipping
+2024-03-05T14:32:32 - add pot odds calculation
+2024-03-05T17:30:26 - fix timeout handling
+2024-03-05T10:39:28 - clean up code
+2024-03-05T19:38:53 - update dependencies
+2024-03-05T11:57:53 - update search depth
+2024-03-06T15:36:26 - add data augmentation
+2024-03-06T19:56:54 - fix UCB formula
+2024-03-06T16:08:10 - add data augmentation
+2024-03-06T10:59:56 - bug fixes
+2024-03-07T20:11:41 - fix gradient clipping
+2024-03-07T11:15:12 - fix win rate tracking
+2024-03-07T23:08:08 - fix hand evaluation bug
+2024-03-08T18:03:58 - fix win rate tracking
+2024-03-08T10:08:14 - fix edge case in search
+2024-03-08T18:16:42 - update docs
+2024-03-08T09:29:53 - update API calls
+2024-03-09T09:54:10 - minor fixes
+2024-03-09T20:46:15 - fix information set tracking
+2024-03-09T16:16:13 - fix fold threshold
+2024-03-10T10:49:15 - refactor game loop
+2024-03-10T14:07:57 - fix bankroll tracking
+2024-03-10T15:57:13 - fix tensor shapes
+2024-03-10T15:32:44 - add checkpoint saving
+2024-03-11T22:25:33 - improve self-play speed
+2024-03-11T16:34:46 - improve action selection
+2024-03-11T13:56:54 - improve training stability
+2024-03-11T15:46:50 - fix leak detection
+2024-03-12T14:15:07 - improve self-play speed
+2024-03-12T17:46:33 - fix distributed training sync
+2024-03-12T11:59:13 - fix bankroll tracking
+2024-03-12T11:59:05 - update self-play worker
+2024-03-13T11:50:31 - fix distributed training sync
+2024-03-13T11:33:40 - stability improvements
+2024-03-13T21:59:41 - fix bet sizing encoding
+2024-03-13T22:43:29 - fix card abstraction
+2024-03-13T16:57:15 - fix all-in detection
+2024-03-14T11:36:34 - update requirements
+2024-03-14T16:59:51 - fix distributed training sync
+2024-03-14T23:48:48 - add model comparison
+2024-03-14T11:27:19 - fix edge case in search
+2024-03-15T14:59:39 - refactor encoding module
+2024-03-15T21:08:54 - add temperature scheduling
+2024-03-15T23:55:55 - stability improvements
+2024-03-16T11:46:37 - fix checkpoint loading
+2024-03-16T09:55:49 - refactor network architecture
+2024-03-16T14:21:28 - update self-play worker
+2024-03-16T11:13:19 - minor fixes
+2024-03-16T09:10:49 - performance improvements
+2024-03-16T16:59:31 - fix bankroll tracking
+2024-03-17T21:50:11 - add variant support
+2024-03-17T21:25:11 - add bluff frequency tuning
+2024-03-17T14:15:06 - fix distributed training sync
+2024-03-18T19:27:21 - update subgame solver
+2024-03-18T21:15:30 - fix node expansion
+2024-03-18T09:03:01 - fix policy head
+2024-03-19T15:13:00 - fix card abstraction
+2024-03-19T18:16:38 - fix checkpoint loading
+2024-03-19T10:07:18 - fix win rate tracking
+2024-03-19T22:02:40 - improve GTO convergence
+2024-03-19T22:31:00 - add data augmentation
+2024-03-20T13:30:51 - add tests
+2024-03-20T20:54:45 - fix tensor shapes
+2024-03-20T19:58:46 - add hand analysis
+2024-03-20T18:47:59 - fix card abstraction
+2024-03-20T19:48:22 - fix edge case in search
+2024-03-21T23:23:15 - update subgame solver
+2024-03-21T09:09:35 - add preflop range support
+2024-03-21T12:47:33 - fix hand evaluation bug
+2024-03-21T16:29:13 - update search depth
+2024-03-22T21:20:16 - improve pruning
+2024-03-22T15:22:19 - add temperature scheduling
+2024-03-22T09:13:23 - fix policy head
+2024-03-23T15:26:06 - refactor game loop
+2024-03-23T16:59:04 - add logging
+2024-03-23T11:00:26 - refactor network architecture
+2024-03-24T18:26:32 - update dependencies
+2024-03-24T20:30:51 - code cleanup
+2024-03-24T20:49:56 - refactor game loop
+2024-03-25T19:03:36 - improve action selection
+2024-03-25T20:01:56 - add position evaluation
+2024-03-25T19:41:47 - fix batch normalization
+2024-03-25T15:23:33 - improve curriculum scheduling
+2024-03-25T23:59:40 - code cleanup
+2024-03-25T09:31:50 - refactor utils
+2024-03-26T10:59:14 - improve self-play speed
+2024-03-26T10:14:02 - update API calls
+2024-03-26T14:07:56 - fix batch normalization
+2024-03-26T13:42:47 - fix card abstraction
+2024-03-27T19:22:54 - fix fold threshold
+2024-03-27T10:58:07 - update self-play worker
+2024-03-28T23:28:46 - add variant support
+2024-03-28T22:43:28 - stability improvements
+2024-03-28T22:57:03 - update dirichlet noise
+2024-03-29T19:18:09 - improve training stability
+2024-03-29T20:16:27 - fix tests
+2024-03-29T11:57:14 - improve inference speed
+2024-03-30T22:15:14 - fix clock management
+2024-03-30T18:01:19 - fix poker platform integration
+2024-03-30T14:28:35 - bug fixes
+2024-03-30T18:25:37 - improve action selection
+2024-03-30T12:21:57 - fix gradient clipping
+2024-03-30T20:16:14 - stability improvements
+2024-03-30T09:31:48 - performance improvements
+2024-03-31T15:07:39 - update training config
+2024-03-31T22:47:37 - improve inference speed
+2024-03-31T14:43:07 - fix information set tracking
+2024-03-31T16:36:55 - fix tests
+2024-03-31T18:25:50 - update CFR solver parameters
+2024-04-01T20:52:49 - fix hand evaluation bug
+2024-04-01T15:25:46 - improve data pipeline
+2024-04-01T18:42:04 - fix bankroll tracking
+2024-04-01T22:15:13 - fix exploitability calc
+2024-04-01T19:08:10 - update API calls
+2024-04-02T22:50:40 - update dirichlet noise
+2024-04-02T13:09:55 - refactor encoding module
+2024-04-02T21:53:06 - update range analysis
+2024-04-03T09:30:12 - update EV calculation
+2024-04-03T10:25:08 - add data augmentation
+2024-04-03T11:27:04 - add tests
+2024-04-04T18:03:05 - add reconnection logic
+2024-04-04T10:09:54 - update search depth
+2024-04-04T23:29:52 - update value network
+2024-04-04T10:19:19 - update subgame solver
+2024-04-04T13:30:35 - fix leak detection
+2024-04-05T16:44:12 - update dirichlet noise
+2024-04-05T11:34:46 - fix UCB formula
+2024-04-05T11:33:08 - stability improvements
+2024-04-05T12:29:11 - add temperature scheduling
+2024-04-06T14:02:11 - fix card abstraction
+2024-04-06T14:40:16 - stability improvements
+2024-04-06T18:50:20 - code cleanup
+2024-04-06T09:22:43 - improve pruning
+2024-04-07T14:49:25 - fix tensor shapes
+2024-04-07T10:52:28 - add bluff frequency tuning
+2024-04-07T18:39:41 - fix hand evaluation bug
+2024-04-07T15:02:33 - bug fixes
+2024-04-07T22:51:58 - update value network
+2024-04-08T13:21:58 - add checkpoint saving
+2024-04-08T11:47:53 - fix policy head
+2024-04-08T11:18:25 - update dependencies
+2024-04-11T11:39:15 - update training config
+2024-04-11T20:08:26 - fix clock management
+2024-04-11T19:29:38 - improve action selection
+2024-04-11T20:49:11 - fix learning rate schedule
+2024-04-11T18:20:05 - update EV calculation
+2024-04-12T17:35:12 - update API calls
+2024-04-12T19:28:07 - improve self-play speed
+2024-04-12T13:51:58 - fix policy head
+2024-04-12T12:13:39 - fix policy head
+2024-04-12T13:25:20 - update dependencies
+2024-04-12T17:18:41 - add replay buffer
+2024-04-13T20:28:55 - fix distributed training sync
+2024-04-13T16:44:52 - add temperature scheduling
+2024-04-14T13:17:02 - update raise logic
+2024-04-14T20:41:55 - fix information set tracking
+2024-04-14T16:29:35 - update dirichlet noise
+2024-04-15T13:31:45 - add preflop range support
+2024-04-15T16:53:20 - code cleanup
+2024-04-15T17:33:10 - improve training stability
+2024-04-15T21:04:05 - add replay buffer
+2024-04-16T17:56:52 - fix timeout handling
+2024-04-16T13:40:56 - fix tensor shapes
+2024-04-16T16:45:13 - refactor utils
+2024-04-16T14:36:43 - fix action space encoding
+2024-04-16T23:58:32 - fix UCB formula
+2024-04-16T13:03:49 - fix checkpoint loading
+2024-04-16T19:37:53 - optimize memory usage
+2024-04-17T10:31:46 - fix tests
+2024-04-17T13:40:11 - add data augmentation
+2024-04-17T13:31:06 - update bot logic
+2024-04-17T09:24:55 - update bot logic
+2024-04-17T20:00:32 - update CFR solver parameters
+2024-04-17T09:09:42 - bug fixes
+2024-04-17T22:50:30 - improve strategy computation
+2024-04-18T16:09:15 - update dependencies
+2024-04-18T14:50:49 - fix information set tracking
+2024-04-18T20:24:58 - improve training stability
+2024-04-18T16:45:41 - refactor trainer
+2024-04-19T15:58:32 - update value network
+2024-04-19T17:53:28 - update self-play worker
+2024-04-19T18:37:44 - code cleanup
+2024-04-19T19:30:22 - update requirements
+2024-04-20T18:23:38 - fix fold threshold
+2024-04-20T20:35:25 - update arena scoring
+2024-04-20T10:27:05 - fix clock management
+2024-04-22T16:29:12 - update dependencies
+2024-04-22T10:52:28 - add checkpoint saving
+2024-04-22T11:29:10 - fix edge case in search
+2024-04-22T09:52:49 - performance improvements
+2024-04-23T11:06:56 - improve MCCFR iterations
+2024-04-23T19:59:29 - fix policy head
+2024-04-23T23:31:09 - update EV calculation
+2024-04-24T12:49:08 - update training loop
+2024-04-24T09:06:35 - fix UCB formula
+2024-04-24T19:00:09 - refactor game loop
+2024-04-24T18:28:18 - fix node expansion
+2024-04-24T12:56:22 - fix action space encoding
+2024-04-25T12:47:04 - fix tests
+2024-04-26T16:54:27 - fix win rate tracking
+2024-04-26T18:32:45 - fix gradient clipping
+2024-04-26T22:13:16 - update training config
+2024-04-26T17:45:43 - fix node expansion
+2024-04-26T21:21:15 - add replay buffer
+2024-04-27T13:45:11 - add logging
+2024-04-28T18:05:40 - update value network
+2024-04-28T18:32:33 - add data augmentation
+2024-04-28T19:18:13 - improve pruning
+2024-04-28T21:13:24 - update subgame solver
+2024-04-29T12:37:32 - code cleanup
+2024-04-29T14:29:02 - update training loop
+2024-04-29T16:57:09 - improve data pipeline
+2024-04-29T12:18:18 - fix exploitability calc
+2024-05-01T16:17:45 - add tests
+2024-05-01T13:18:46 - fix edge case in search
+2024-05-01T16:45:45 - optimize card encoding
+2024-05-02T15:58:26 - update config
+2024-05-02T17:42:24 - improve neural network
+2024-05-02T23:49:41 - refactor network architecture
+2024-05-02T19:47:50 - update dirichlet noise
+2024-05-02T17:48:28 - add variant support
+2024-05-03T22:50:38 - fix node expansion
+2024-05-03T10:26:50 - improve self-play speed
+2024-05-03T14:50:10 - fix card abstraction
+2024-05-03T19:05:19 - update raise logic
+2024-05-03T16:43:20 - add hand analysis
+2024-05-03T18:54:11 - fix batch normalization
+2024-05-04T19:56:17 - fix node expansion
+2024-05-04T19:09:27 - add tests
+2024-05-04T09:50:37 - add temperature scheduling
+2024-05-04T15:59:52 - fix policy head
+2024-05-04T09:42:32 - update MCCFR exploration
+2024-05-05T20:22:20 - update dirichlet noise
+2024-05-05T18:28:28 - optimize memory usage
+2024-05-06T16:09:42 - refactor encoding module
+2024-05-06T10:48:53 - add hand analysis
+2024-05-08T23:39:02 - improve strategy computation
+2024-05-08T15:01:54 - update search depth
+2024-05-08T23:11:40 - refactor encoding module
+2024-05-09T11:51:34 - performance improvements
+2024-05-09T10:20:05 - update training loop
+2024-05-09T18:39:51 - improve data pipeline
+2024-05-09T18:00:22 - fix tests
+2024-05-09T18:17:50 - add temperature scheduling
+2024-05-09T13:42:43 - add hand analysis
+2024-05-10T10:25:31 - fix bankroll tracking
+2024-05-11T23:17:02 - fix win rate tracking
+2024-05-11T20:36:23 - improve pruning
+2024-05-11T15:23:28 - refactor utils
+2024-05-12T18:54:14 - add arena evaluation
+2024-05-12T11:33:25 - optimize memory usage
+2024-05-12T10:25:38 - update API calls
+2024-05-13T19:28:44 - fix hand evaluation bug
+2024-05-13T18:36:52 - fix checkpoint loading
+2024-05-13T21:54:01 - add position evaluation
+2024-05-14T17:33:26 - add parallel search
+2024-05-14T17:58:23 - fix information set tracking
+2024-05-14T22:53:46 - improve training stability
+2024-05-15T14:08:03 - add data augmentation
+2024-05-15T11:06:56 - improve pruning
+2024-05-15T20:04:01 - fix information set tracking
+2024-05-16T10:30:36 - fix time management
+2024-05-16T17:44:11 - update CFR solver parameters
+2024-05-16T14:41:22 - performance improvements
+2024-05-16T19:21:03 - fix distributed training sync
+2024-05-17T10:04:38 - update requirements
+2024-05-17T21:25:58 - improve neural network
+2024-05-18T09:55:16 - update dirichlet noise
+2024-05-18T15:56:30 - refactor game loop
+2024-05-18T09:27:05 - fix clock management
+2024-05-18T19:33:27 - add reconnection logic
+2024-05-18T20:46:22 - improve training stability
+2024-05-18T19:56:02 - improve training stability
+2024-05-19T11:36:28 - improve action selection
+2024-05-19T11:30:19 - fix edge case in search
+2024-05-19T15:49:17 - update hand formatting
+2024-05-19T18:02:55 - fix action space encoding
+2024-05-20T20:45:05 - fix win rate tracking
+2024-05-20T16:00:26 - improve action selection
+2024-05-20T22:43:56 - improve curriculum scheduling
+2024-05-21T14:14:17 - add tests
+2024-05-21T11:58:59 - performance improvements
+2024-05-21T12:14:10 - add tests
+2024-05-21T22:50:40 - improve curriculum scheduling
+2024-05-22T19:56:57 - refactor trainer
+2024-05-22T14:57:11 - add checkpoint saving
+2024-05-22T17:45:02 - minor fixes
+2024-05-22T21:02:05 - add checkpoint saving
+2024-05-22T12:36:45 - improve MCCFR iterations
+2024-05-23T19:48:17 - bug fixes
+2024-05-23T21:07:03 - improve inference speed
+2024-05-23T23:12:39 - add logging
+2024-05-24T15:33:24 - fix card abstraction
+2024-05-24T09:16:58 - add pot odds calculation
+2024-05-24T16:23:34 - fix win rate tracking
+2024-05-24T20:45:00 - improve GTO convergence
+2024-05-25T23:07:26 - add variant support
+2024-05-25T20:38:02 - add hand analysis
+2024-05-25T09:22:21 - add arena evaluation
+2024-05-25T22:41:35 - improve pruning
+2024-05-25T20:59:29 - improve inference speed
+2024-05-25T21:09:23 - fix clock management
+2024-05-26T12:06:33 - update CFR solver parameters
+2024-05-26T12:30:31 - add hand analysis
+2024-05-26T18:43:17 - improve GTO convergence
+2024-05-26T19:02:04 - add bluff frequency tuning
+2024-05-27T22:00:00 - add replay buffer
+2024-05-28T15:30:52 - improve inference speed
+2024-05-28T19:27:30 - clean up code
+2024-05-28T17:34:34 - update training loop
+2024-05-29T17:36:49 - refactor utils
+2024-05-29T13:48:13 - improve postflop play
+2024-05-29T23:36:53 - fix gradient clipping
+2024-05-29T14:34:40 - add model comparison
+2024-05-29T17:42:04 - add temperature scheduling
+2024-05-30T16:44:47 - update arena scoring
+2024-05-30T15:20:38 - add replay buffer
+2024-05-31T17:57:32 - clean up code
+2024-05-31T18:19:06 - fix timeout handling
+2024-05-31T19:08:04 - update raise logic
+2024-05-31T14:16:58 - fix edge case in search
+2024-05-31T10:39:54 - add parallel search
+2024-05-31T18:33:54 - fix win rate tracking
+2024-06-01T09:17:47 - improve postflop play
+2024-06-01T13:36:32 - fix node expansion
+2024-06-01T10:51:37 - update config
+2024-06-01T19:52:07 - fix clock management
+2024-06-01T18:50:57 - improve neural network
+2024-06-01T15:28:28 - bug fixes
+2024-06-01T20:09:14 - add model comparison
+2024-06-02T11:59:59 - fix bet sizing encoding
+2024-06-02T21:59:19 - improve pruning
+2024-06-02T14:27:16 - update hand formatting
+2024-06-02T10:19:53 - fix tests
+2024-06-02T17:33:32 - fix policy head
+2024-06-03T23:23:27 - add data augmentation
+2024-06-03T17:54:28 - fix checkpoint loading
+2024-06-03T17:30:34 - add model comparison
+2024-06-03T13:22:23 - update bot logic
+2024-06-04T21:28:37 - update training loop
+2024-06-04T12:38:58 - fix bankroll tracking
+2024-06-04T11:36:09 - fix checkpoint loading
+2024-06-04T20:27:15 - fix policy head
+2024-06-05T15:45:01 - fix information set tracking
+2024-06-05T11:51:22 - stability improvements
+2024-06-05T19:39:47 - update training config
+2024-06-05T14:16:42 - improve pruning
+2024-06-05T20:34:00 - add reconnection logic
+2024-06-06T17:54:06 - fix all-in detection
+2024-06-06T20:57:19 - fix exploitability calc
+2024-06-06T16:25:31 - update hand formatting
+2024-06-06T22:53:59 - fix distributed training sync
+2024-06-06T12:39:40 - fix poker platform integration
+2024-06-06T23:49:31 - improve session management
+2024-06-06T13:12:21 - add tests
+2024-06-07T18:23:53 - update API calls
+2024-06-07T15:42:06 - improve action selection
+2024-06-07T10:20:57 - stability improvements
+2024-06-07T17:15:36 - clean up code
+2024-06-08T10:59:56 - fix bankroll tracking
+2024-06-08T12:57:13 - minor fixes
+2024-06-09T12:57:16 - improve pruning
+2024-06-09T23:32:32 - improve postflop play
+2024-06-09T09:54:52 - update docs
+2024-06-09T15:50:34 - fix information set tracking
+2024-06-09T13:21:43 - fix edge case in search
+2024-06-09T17:47:52 - fix clock management
+2024-06-10T16:16:04 - fix checkpoint loading
+2024-06-10T20:51:49 - fix win rate tracking
+2024-06-11T21:06:14 - update raise logic
+2024-06-11T17:28:28 - code cleanup
+2024-06-11T14:27:28 - update training loop
+2024-06-11T23:32:25 - update hand formatting
+2024-06-11T09:50:22 - improve data pipeline
+2024-06-12T14:29:43 - fix edge case in search
+2024-06-12T13:21:22 - stability improvements
+2024-06-12T17:52:27 - add checkpoint saving
+2024-06-12T23:41:33 - update EV calculation
+2024-06-12T21:05:06 - improve GTO convergence
+2024-06-12T12:57:57 - clean up code
+2024-06-12T14:41:12 - improve postflop play
+2024-06-13T23:44:14 - optimize card encoding
+2024-06-13T12:45:37 - fix tests
+2024-06-13T15:02:56 - fix time management
+2024-06-14T19:41:35 - add reconnection logic
+2024-06-14T09:43:06 - improve data pipeline
+2024-06-14T23:39:03 - fix distributed training sync
+2024-06-14T10:46:05 - add pot odds calculation
+2024-06-14T14:58:04 - update arena scoring
+2024-06-14T14:01:10 - improve pruning
+2024-06-14T19:20:33 - improve session management
+2024-06-15T17:12:21 - improve postflop play
+2024-06-15T11:59:14 - fix poker platform integration
+2024-06-15T12:19:32 - update dirichlet noise
+2024-06-15T13:08:51 - update value network
+2024-06-15T23:02:50 - fix action space encoding
+2024-06-15T11:05:19 - improve training stability
+2024-06-15T12:02:31 - add arena evaluation
+2024-06-16T17:52:40 - improve curriculum scheduling
+2024-06-16T11:40:02 - clean up code
+2024-06-16T09:26:37 - update CFR solver parameters
+2024-06-16T16:59:15 - improve postflop play
+2024-06-17T17:42:16 - stability improvements
+2024-06-17T09:27:10 - add arena evaluation
+2024-06-17T15:46:28 - add parallel search
+2024-06-17T20:15:20 - fix win rate tracking
+2024-06-18T13:48:19 - update EV calculation
+2024-06-18T21:01:26 - optimize card encoding
+2024-06-18T20:24:03 - fix checkpoint loading
+2024-06-18T09:37:55 - add data augmentation
+2024-06-19T16:19:12 - fix UCB formula
+2024-06-19T20:05:37 - fix information set tracking
+2024-06-19T17:32:50 - fix time management
+2024-06-20T15:44:06 - improve GTO convergence
+2024-06-20T14:58:52 - add pot odds calculation
+2024-06-20T19:59:32 - add hand analysis
+2024-06-20T20:07:21 - improve session management
+2024-06-20T21:38:51 - improve MCCFR iterations
+2024-06-20T10:06:51 - improve postflop play
+2024-06-20T23:32:56 - add logging
+2024-06-21T19:21:54 - fix exploitability calc
+2024-06-21T10:33:00 - fix fold threshold
+2024-06-22T21:38:19 - update dependencies
+2024-06-22T16:46:28 - add pot odds calculation
+2024-06-23T19:44:02 - update value network
+2024-06-23T11:15:47 - fix distributed training sync
+2024-06-24T21:43:16 - fix timeout handling
+2024-06-25T17:07:41 - update CFR solver parameters
+2024-06-25T17:09:14 - optimize card encoding
+2024-06-25T21:07:48 - fix bet sizing encoding
+2024-06-25T18:41:49 - fix card abstraction
+2024-06-26T19:04:34 - fix checkpoint loading
+2024-06-26T15:16:11 - add bluff frequency tuning
+2024-06-26T21:44:46 - improve GTO convergence
+2024-06-27T09:09:27 - update raise logic
+2024-06-27T10:38:13 - improve curriculum scheduling
+2024-06-27T14:56:00 - update search depth
+2024-06-27T19:36:50 - tune hyperparameters
+2024-06-28T17:32:25 - refactor game loop
+2024-06-28T17:35:05 - update dirichlet noise
+2024-06-28T18:40:09 - improve GTO convergence
+2024-06-28T20:09:02 - add position evaluation
+2024-06-28T11:01:33 - stability improvements
+2024-06-29T13:56:54 - update docs
+2024-06-29T22:25:15 - fix batch normalization
+2024-06-29T16:22:04 - improve strategy computation
+2024-06-29T19:19:29 - add logging
+2024-06-30T19:21:56 - fix tests
+2024-06-30T19:07:45 - fix learning rate schedule
+2024-06-30T17:44:56 - add checkpoint saving
+2024-06-30T17:28:24 - fix tensor shapes
+2024-06-30T09:22:47 - fix timeout handling
+2024-06-30T12:00:31 - fix checkpoint loading
+2024-06-30T23:28:17 - add reconnection logic
+2024-07-01T09:17:03 - fix gradient clipping
+2024-07-01T18:09:00 - add preflop range support
+2024-07-01T20:35:00 - update training config
+2024-07-01T22:22:41 - fix tensor shapes
+2024-07-02T12:47:50 - fix bankroll tracking
+2024-07-02T20:09:15 - improve strategy computation
+2024-07-02T20:12:17 - update search depth
+2024-07-02T16:18:17 - improve self-play speed
+2024-07-02T14:21:34 - update MCCFR exploration
+2024-07-04T16:01:13 - add preflop range support
+2024-07-04T13:43:34 - add tests
+2024-07-04T23:44:40 - update training loop
+2024-07-04T09:30:26 - improve MCCFR iterations
+2024-07-06T13:57:37 - improve action selection
+2024-07-06T21:17:20 - fix timeout handling
+2024-07-06T11:21:09 - improve inference speed
+2024-07-06T13:19:47 - improve pruning
+2024-07-06T10:57:19 - update dirichlet noise
+2024-07-06T23:15:00 - fix bet sizing encoding
+2024-07-07T13:46:45 - fix tests
+2024-07-07T14:46:59 - fix all-in detection
+2024-07-07T21:44:19 - optimize card encoding
+2024-07-08T09:58:51 - clean up code
+2024-07-08T11:40:15 - add reconnection logic
+2024-07-08T23:19:18 - add logging
+2024-07-09T18:34:57 - add logging
+2024-07-09T16:25:51 - improve self-play speed
+2024-07-09T22:12:50 - update training loop
+2024-07-10T20:38:34 - fix hand evaluation bug
+2024-07-10T20:54:09 - fix timeout handling
+2024-07-10T16:48:01 - fix card abstraction
+2024-07-11T21:36:21 - fix information set tracking
+2024-07-11T23:05:41 - tune hyperparameters
+2024-07-11T11:33:39 - update range analysis
+2024-07-11T18:25:09 - improve data pipeline
+2024-07-13T18:55:05 - tune hyperparameters
+2024-07-13T12:39:04 - optimize memory usage
+2024-07-13T12:09:02 - add checkpoint saving
+2024-07-13T10:33:52 - minor fixes
+2024-07-13T18:47:52 - fix bet sizing encoding
+2024-07-13T20:43:27 - update value network
+2024-07-13T22:51:04 - fix win rate tracking
+2024-07-14T21:39:18 - fix information set tracking
+2024-07-14T22:07:59 - fix action space encoding
+2024-07-14T22:04:36 - update search depth
+2024-07-14T14:14:55 - optimize memory usage
+2024-07-14T11:54:44 - optimize memory usage
+2024-07-14T22:50:16 - refactor utils
+2024-07-16T09:29:26 - add preflop range support
+2024-07-16T11:20:35 - optimize card encoding
+2024-07-16T13:51:42 - minor fixes
+2024-07-16T14:52:15 - add pot odds calculation
+2024-07-16T23:57:24 - update self-play worker
+2024-07-17T13:35:55 - update value network
+2024-07-17T12:34:24 - improve postflop play
+2024-07-17T09:43:52 - update training config
+2024-07-17T22:18:37 - update dependencies
+2024-07-18T19:04:22 - update range analysis
+2024-07-18T18:03:14 - add bluff frequency tuning
+2024-07-18T09:32:42 - improve opponent modeling
+2024-07-18T18:32:10 - update dependencies
+2024-07-18T18:21:58 - add temperature scheduling
+2024-07-18T23:03:24 - fix information set tracking
+2024-07-18T13:19:03 - fix distributed training sync
+2024-07-19T23:20:33 - fix information set tracking
+2024-07-19T19:20:47 - bug fixes
+2024-07-19T20:12:28 - optimize memory usage
+2024-07-19T12:18:16 - add position evaluation
+2024-07-19T09:10:57 - update requirements
+2024-07-20T12:23:25 - performance improvements
+2024-07-20T19:59:01 - update dirichlet noise
+2024-07-20T15:08:09 - update search depth
+2024-07-20T23:06:50 - fix poker platform integration
+2024-07-20T20:01:09 - fix timeout handling
+2024-07-21T17:49:52 - fix timeout handling
+2024-07-21T09:45:47 - improve data pipeline
+2024-07-21T18:07:50 - improve data pipeline
+2024-07-21T10:29:17 - add temperature scheduling
+2024-07-21T15:17:02 - improve action selection
+2024-07-21T12:04:29 - add variant support
+2024-07-22T14:08:15 - fix checkpoint loading
+2024-07-22T18:29:50 - update config
+2024-07-22T15:03:27 - add hand analysis
+2024-07-23T14:00:00 - fix learning rate schedule
+2024-07-24T21:12:38 - fix leak detection
+2024-07-24T09:56:28 - add parallel search
+2024-07-24T13:42:34 - add replay buffer
+2024-07-24T17:06:50 - improve pruning
+2024-07-24T22:02:31 - fix bet sizing encoding
+2024-07-24T17:29:42 - add reconnection logic
+2024-07-25T10:37:46 - add temperature scheduling
+2024-07-25T12:30:09 - improve pruning
+2024-07-26T18:47:35 - add reconnection logic
+2024-07-26T18:45:42 - update value network
+2024-07-26T09:23:26 - code cleanup
+2024-07-26T20:15:29 - improve inference speed
+2024-07-27T14:38:21 - improve training stability
+2024-07-27T13:38:06 - fix policy head
+2024-07-27T12:48:12 - fix leak detection
+2024-07-27T16:27:05 - fix bankroll tracking
+2024-07-28T22:57:22 - update training config
+2024-07-28T22:47:07 - add hand analysis
+2024-07-28T18:16:17 - fix UCB formula
+2024-07-29T09:16:24 - optimize card encoding
+2024-07-29T10:07:47 - update API calls
+2024-07-30T15:38:47 - improve training stability
+2024-07-30T19:35:09 - fix hand evaluation bug
+2024-07-31T12:49:03 - refactor game loop
+2024-07-31T19:17:19 - update training config
+2024-07-31T23:02:50 - update training config
+2024-07-31T17:18:36 - improve curriculum scheduling
+2024-07-31T20:54:37 - code cleanup
+2024-08-01T17:18:30 - add hand analysis
+2024-08-01T17:55:20 - update self-play worker
+2024-08-01T11:47:41 - improve postflop play
+2024-08-02T15:11:35 - add checkpoint saving
+2024-08-02T15:29:02 - update self-play worker
+2024-08-02T15:09:17 - update config
+2024-08-03T19:01:23 - bug fixes
+2024-08-03T12:50:11 - fix information set tracking
+2024-08-03T12:00:07 - add tests
+2024-08-03T14:04:02 - fix edge case in search
+2024-08-04T20:07:45 - fix win rate tracking
+2024-08-04T21:50:34 - update hand formatting
+2024-08-04T17:46:05 - update value network
+2024-08-04T09:33:17 - optimize memory usage
+2024-08-04T22:23:50 - optimize memory usage
+2024-08-04T19:06:00 - stability improvements
+2024-08-04T15:29:08 - refactor game loop
+2024-08-05T19:30:07 - update value network
+2024-08-05T20:12:37 - fix learning rate schedule
+2024-08-05T12:22:09 - fix fold threshold
+2024-08-06T21:10:42 - fix checkpoint loading
+2024-08-07T12:35:05 - fix time management
+2024-08-08T19:50:23 - add reconnection logic
+2024-08-08T15:28:58 - add preflop range support
+2024-08-08T19:57:19 - improve self-play speed
+2024-08-08T10:39:50 - add bluff frequency tuning
+2024-08-09T19:38:17 - fix UCB formula
+2024-08-09T10:22:19 - improve postflop play
+2024-08-09T13:16:21 - fix card abstraction
+2024-08-10T13:53:27 - improve curriculum scheduling
+2024-08-10T14:01:11 - tune hyperparameters
+2024-08-10T14:26:31 - improve self-play speed
+2024-08-10T19:49:27 - fix UCB formula
+2024-08-10T17:56:24 - add logging
+2024-08-10T09:19:40 - add position evaluation
+2024-08-10T16:19:18 - fix distributed training sync
+2024-08-11T17:25:29 - add temperature scheduling
+2024-08-11T22:47:56 - fix tests
+2024-08-12T21:31:51 - add logging
+2024-08-12T17:51:53 - improve MCCFR iterations
+2024-08-12T10:27:24 - fix time management
+2024-08-12T16:24:40 - update dirichlet noise
+2024-08-12T22:09:59 - fix win rate tracking
+2024-08-13T13:22:51 - update dependencies
+2024-08-13T10:38:17 - add checkpoint saving
+2024-08-13T12:22:51 - add pot odds calculation
+2024-08-13T22:35:45 - refactor game loop
+2024-08-13T10:34:39 - fix tensor shapes
+2024-08-13T11:11:39 - fix hand evaluation bug
+2024-08-14T14:44:18 - optimize memory usage
+2024-08-14T09:39:17 - clean up code
+2024-08-14T13:01:59 - fix card abstraction
+2024-08-14T15:48:49 - fix exploitability calc
+2024-08-15T17:55:45 - improve action selection
+2024-08-15T22:36:39 - minor fixes
+2024-08-15T17:20:16 - improve MCCFR iterations
+2024-08-16T15:18:17 - fix time management
+2024-08-16T16:08:48 - improve strategy computation
+2024-08-16T21:10:19 - add parallel search
+2024-08-16T10:35:11 - add data augmentation
+2024-08-16T13:27:45 - fix learning rate schedule
+2024-08-16T17:28:08 - improve neural network
+2024-08-17T20:16:30 - fix win rate tracking
+2024-08-17T13:40:03 - update hand formatting
+2024-08-18T20:18:40 - fix node expansion
+2024-08-18T10:41:12 - tune hyperparameters
+2024-08-18T10:22:44 - add arena evaluation
+2024-08-18T23:37:08 - fix poker platform integration
+2024-08-18T15:57:45 - update MCCFR exploration
+2024-08-19T21:22:03 - add replay buffer
+2024-08-19T13:28:46 - refactor network architecture
+2024-08-20T17:26:30 - fix edge case in search
+2024-08-20T19:11:19 - add tests
+2024-08-20T12:12:50 - update API calls
+2024-08-20T22:26:37 - optimize card encoding
+2024-08-21T18:55:23 - fix node expansion
+2024-08-21T11:33:27 - fix fold threshold
+2024-08-22T12:41:38 - minor fixes
+2024-08-22T20:51:24 - fix node expansion
+2024-08-22T17:22:28 - refactor trainer
+2024-08-23T13:27:45 - fix clock management
+2024-08-23T11:59:46 - add hand analysis
+2024-08-23T22:14:38 - update search depth
+2024-08-24T23:59:09 - add logging
+2024-08-24T19:11:49 - fix information set tracking
+2024-08-24T22:06:01 - update API calls
+2024-08-24T11:16:31 - refactor trainer
+2024-08-24T15:54:14 - add bluff frequency tuning
+2024-08-24T22:02:39 - fix leak detection
+2024-08-25T19:26:07 - update bot logic
+2024-08-25T16:53:16 - fix distributed training sync
+2024-08-26T12:26:36 - fix information set tracking
+2024-08-26T09:56:06 - add bluff frequency tuning
+2024-08-26T15:17:46 - fix node expansion
+2024-08-26T12:53:13 - optimize card encoding
+2024-08-27T12:05:33 - fix gradient clipping
+2024-08-27T11:50:06 - update hand formatting
+2024-08-27T13:34:55 - add data augmentation
+2024-08-27T14:07:31 - add checkpoint saving
+2024-08-27T17:37:00 - fix gradient clipping
+2024-08-27T12:31:27 - fix hand evaluation bug
+2024-08-27T19:28:48 - fix distributed training sync
+2024-08-30T09:43:43 - optimize card encoding
+2024-08-30T21:37:52 - fix policy head
+2024-08-30T21:02:39 - fix gradient clipping
+2024-08-31T12:20:40 - code cleanup
+2024-08-31T20:57:31 - refactor trainer
+2024-08-31T23:55:06 - fix fold threshold
+2024-08-31T19:35:17 - fix bankroll tracking
+2024-09-02T12:25:48 - improve data pipeline
+2024-09-02T22:11:47 - stability improvements
+2024-09-02T21:57:04 - add logging
+2024-09-03T13:13:18 - update range analysis
+2024-09-03T20:17:38 - add reconnection logic
+2024-09-03T22:53:38 - fix hand evaluation bug
+2024-09-04T09:54:21 - update CFR solver parameters
+2024-09-04T18:29:10 - update dependencies
+2024-09-04T18:59:35 - refactor encoding module
+2024-09-04T23:13:08 - add variant support
+2024-09-04T11:01:30 - minor fixes
+2024-09-04T09:40:39 - refactor network architecture
+2024-09-05T23:33:13 - update self-play worker
+2024-09-05T23:13:18 - fix tests
+2024-09-05T18:34:12 - update EV calculation
+2024-09-05T09:06:44 - add model comparison
+2024-09-05T21:12:39 - add hand analysis
+2024-09-05T09:22:30 - improve GTO convergence
+2024-09-06T09:09:07 - add hand analysis
+2024-09-06T22:23:37 - add hand analysis
+2024-09-06T15:39:39 - add preflop range support
+2024-09-06T20:07:28 - add logging
+2024-09-06T17:50:46 - fix exploitability calc
+2024-09-06T14:33:36 - add arena evaluation
+2024-09-07T15:10:30 - add replay buffer
+2024-09-07T21:32:39 - add logging
+2024-09-07T15:19:58 - optimize card encoding
+2024-09-07T09:00:22 - fix batch normalization
+2024-09-08T14:05:08 - add temperature scheduling
+2024-09-08T21:20:53 - improve self-play speed
+2024-09-08T12:09:55 - add arena evaluation
+2024-09-08T09:15:37 - fix card abstraction
+2024-09-08T14:30:42 - improve MCCFR iterations
+2024-09-08T19:13:58 - update dependencies
+2024-09-09T19:50:51 - update EV calculation
+2024-09-09T09:09:15 - fix time management
+2024-09-09T15:57:02 - optimize memory usage
+2024-09-09T09:07:48 - fix UCB formula
+2024-09-10T15:01:07 - fix clock management
+2024-09-10T20:53:54 - update CFR solver parameters
+2024-09-10T09:34:49 - update dirichlet noise
+2024-09-10T22:37:38 - add reconnection logic
+2024-09-10T11:34:40 - fix checkpoint loading
+2024-09-10T22:11:06 - add logging
+2024-09-10T19:08:25 - improve strategy computation
+2024-09-11T22:45:47 - fix gradient clipping
+2024-09-11T20:06:48 - update EV calculation
+2024-09-12T19:18:28 - update hand formatting
+2024-09-12T16:03:07 - refactor utils
+2024-09-12T09:08:31 - improve data pipeline
+2024-09-12T16:40:10 - fix action space encoding
+2024-09-12T12:18:45 - fix hand evaluation bug
+2024-09-12T23:01:53 - add parallel search
+2024-09-13T13:46:40 - refactor trainer
+2024-09-13T15:01:14 - update hand formatting
+2024-09-13T09:56:50 - fix bankroll tracking
+2024-09-13T09:18:23 - improve self-play speed
+2024-09-13T09:40:01 - improve opponent modeling
+2024-09-13T09:49:31 - fix card abstraction
+2024-09-13T09:26:29 - improve self-play speed
+2024-09-14T18:52:13 - fix fold threshold
+2024-09-14T13:17:14 - performance improvements
+2024-09-14T16:55:34 - fix poker platform integration
+2024-09-14T15:53:36 - improve action selection
+2024-09-15T09:53:44 - update hand formatting
+2024-09-15T18:33:36 - clean up code
+2024-09-15T20:57:46 - fix win rate tracking
+2024-09-16T13:38:58 - update requirements
+2024-09-16T18:53:10 - fix batch normalization
+2024-09-16T13:21:31 - improve strategy computation
+2024-09-17T12:22:16 - add bluff frequency tuning
+2024-09-18T16:37:14 - bug fixes
+2024-09-18T19:52:11 - update self-play worker
+2024-09-18T10:30:27 - add logging
+2024-09-18T12:47:24 - improve data pipeline
+2024-09-18T21:46:31 - improve MCCFR iterations
+2024-09-19T19:34:05 - update requirements
+2024-09-19T16:03:03 - add tests
+2024-09-19T12:52:04 - update CFR solver parameters
+2024-09-20T18:43:24 - refactor network architecture
+2024-09-20T19:25:46 - fix time management
+2024-09-20T19:09:45 - fix policy head
+2024-09-21T18:28:02 - add bluff frequency tuning
+2024-09-21T12:33:05 - update API calls
+2024-09-21T16:06:46 - optimize card encoding
+2024-09-23T14:39:57 - refactor utils
+2024-09-23T10:19:01 - add variant support
+2024-09-24T10:10:17 - add checkpoint saving
+2024-09-24T19:21:30 - fix all-in detection
+2024-09-24T16:34:15 - add parallel search
+2024-09-25T16:29:45 - improve self-play speed
+2024-09-25T13:37:42 - fix exploitability calc
+2024-09-26T23:53:24 - update API calls
+2024-09-26T20:55:10 - refactor network architecture
+2024-09-26T23:44:59 - update search depth
+2024-09-26T12:10:24 - fix tests
+2024-09-26T13:55:19 - add preflop range support
+2024-09-27T21:38:14 - update bot logic
+2024-09-27T10:39:16 - add hand analysis
+2024-09-27T10:10:08 - update training loop
+2024-09-27T15:02:32 - fix node expansion
+2024-09-27T09:40:37 - update hand formatting
+2024-09-27T16:34:27 - update EV calculation
+2024-09-29T11:37:05 - improve MCCFR iterations
+2024-09-29T17:04:26 - improve training stability
+2024-09-29T13:07:56 - fix checkpoint loading
+2024-09-29T12:21:13 - fix checkpoint loading
+2024-09-30T18:44:29 - update CFR solver parameters
+2024-09-30T11:49:02 - add data augmentation
+2024-09-30T13:48:24 - update arena scoring
+2024-09-30T16:10:39 - fix clock management
+2024-10-01T11:00:14 - improve session management
+2024-10-01T23:20:22 - refactor encoding module
+2024-10-01T10:54:34 - add arena evaluation
+2024-10-01T21:37:22 - improve self-play speed
+2024-10-03T09:12:31 - improve action selection
+2024-10-03T09:26:51 - update range analysis
+2024-10-03T10:40:49 - fix exploitability calc
+2024-10-03T11:29:00 - optimize memory usage
+2024-10-03T19:55:32 - improve pruning
+2024-10-03T15:33:15 - clean up code
+2024-10-04T21:33:36 - add tests
+2024-10-04T23:01:12 - fix checkpoint loading
+2024-10-05T19:35:18 - update config
+2024-10-05T17:27:48 - improve self-play speed
+2024-10-05T18:07:03 - fix batch normalization
+2024-10-06T12:49:59 - fix information set tracking
+2024-10-06T09:19:08 - update docs
+2024-10-06T16:04:06 - add arena evaluation
+2024-10-06T14:37:13 - add arena evaluation
+2024-10-06T23:47:00 - add checkpoint saving
+2024-10-06T09:10:23 - fix exploitability calc
+2024-10-07T22:13:50 - optimize memory usage
+2024-10-07T18:16:58 - refactor network architecture
+2024-10-07T22:34:42 - fix all-in detection
+2024-10-07T15:46:42 - clean up code
+2024-10-08T13:45:57 - minor fixes
+2024-10-08T23:19:35 - add model comparison
+2024-10-08T16:25:39 - add checkpoint saving
+2024-10-08T14:03:07 - fix node expansion
+2024-10-08T09:48:47 - update docs
+2024-10-09T17:29:24 - improve opponent modeling
+2024-10-09T19:37:21 - update requirements
+2024-10-09T22:07:02 - fix leak detection
+2024-10-10T19:03:24 - update docs
+2024-10-10T09:44:23 - improve strategy computation
+2024-10-10T21:42:29 - performance improvements
+2024-10-10T22:17:45 - tune hyperparameters
+2024-10-11T18:22:43 - fix all-in detection
+2024-10-11T10:47:21 - add model comparison
+2024-10-12T17:58:44 - bug fixes
+2024-10-12T17:35:04 - improve strategy computation
+2024-10-12T19:02:46 - update bot logic
+2024-10-12T13:11:41 - fix poker platform integration
+2024-10-13T17:01:16 - improve neural network
+2024-10-13T23:17:38 - add temperature scheduling
+2024-10-13T15:13:17 - improve strategy computation
+2024-10-13T23:42:16 - add hand analysis
+2024-10-14T09:53:13 - add pot odds calculation
+2024-10-14T12:59:59 - update training config
+2024-10-14T18:58:05 - add data augmentation
+2024-10-15T10:10:06 - fix tensor shapes
+2024-10-15T12:01:30 - add arena evaluation
+2024-10-16T20:55:23 - add hand analysis
+2024-10-16T23:03:14 - add hand analysis
+2024-10-16T17:08:39 - fix UCB formula
+2024-10-16T16:25:33 - fix node expansion
+2024-10-16T19:48:38 - improve neural network
+2024-10-17T17:43:03 - improve data pipeline
+2024-10-17T13:16:36 - fix win rate tracking
+2024-10-17T13:51:05 - improve curriculum scheduling
+2024-10-17T18:29:09 - bug fixes
+2024-10-18T20:35:39 - improve GTO convergence
+2024-10-18T23:38:24 - refactor game loop
+2024-10-18T11:48:36 - improve MCCFR iterations
+2024-10-18T22:01:11 - fix edge case in search
+2024-10-19T23:08:08 - fix poker platform integration
+2024-10-19T13:18:45 - update arena scoring
+2024-10-19T23:41:06 - update raise logic
+2024-10-19T16:21:40 - add logging
+2024-10-20T17:36:00 - improve MCCFR iterations
+2024-10-20T13:29:45 - fix bankroll tracking
+2024-10-20T10:29:05 - improve neural network
+2024-10-20T16:01:58 - fix UCB formula
+2024-10-20T17:42:11 - add replay buffer
+2024-10-20T22:19:57 - improve strategy computation
+2024-10-20T22:14:45 - improve self-play speed
+2024-10-21T14:22:20 - improve data pipeline
+2024-10-22T21:39:54 - update EV calculation
+2024-10-22T09:08:24 - stability improvements
+2024-10-23T16:49:32 - improve inference speed
+2024-10-23T11:53:52 - fix all-in detection
+2024-10-24T11:42:32 - fix gradient clipping
+2024-10-24T14:05:00 - add checkpoint saving
+2024-10-24T18:37:10 - update CFR solver parameters
+2024-10-24T18:45:02 - add arena evaluation
+2024-10-24T12:37:18 - add checkpoint saving
+2024-10-24T09:24:42 - performance improvements
+2024-10-25T13:19:09 - fix UCB formula
+2024-10-25T19:29:00 - add hand analysis
+2024-10-25T23:40:36 - update requirements
+2024-10-25T15:42:39 - add hand analysis
+2024-10-25T23:22:57 - tune hyperparameters
+2024-10-26T23:06:41 - fix time management
+2024-10-26T18:52:26 - add bluff frequency tuning
+2024-10-26T16:19:39 - fix information set tracking
+2024-10-27T13:24:33 - update training config
+2024-10-27T22:54:14 - refactor trainer
+2024-10-27T19:49:38 - add variant support
+2024-10-27T16:27:35 - add hand analysis
+2024-10-27T10:39:31 - improve neural network
+2024-10-28T12:19:14 - refactor trainer
+2024-10-28T23:41:26 - fix distributed training sync
+2024-10-28T12:43:58 - improve pruning
+2024-10-28T17:59:36 - improve strategy computation
+2024-10-28T21:39:48 - fix clock management
+2024-10-30T09:00:09 - add temperature scheduling
+2024-10-30T13:44:18 - improve GTO convergence
+2024-10-31T18:24:04 - refactor game loop
+2024-10-31T14:43:50 - add tests
+2024-10-31T14:02:37 - code cleanup
+2024-10-31T09:32:13 - fix checkpoint loading
+2024-11-01T16:25:31 - improve data pipeline
+2024-11-01T12:40:49 - improve opponent modeling
+2024-11-01T15:52:45 - improve self-play speed
+2024-11-01T13:53:21 - add checkpoint saving
+2024-11-01T12:08:09 - update bot logic
+2024-11-01T13:27:03 - fix card abstraction
+2024-11-02T15:50:50 - fix time management
+2024-11-02T09:41:10 - update training config
+2024-11-02T14:31:28 - add pot odds calculation
+2024-11-02T14:58:07 - improve pruning
+2024-11-02T15:06:47 - update dirichlet noise
+2024-11-03T12:10:35 - improve postflop play
+2024-11-03T14:26:33 - fix leak detection
+2024-11-03T21:45:08 - add hand analysis
+2024-11-03T17:18:49 - update hand formatting
+2024-11-04T10:29:12 - add model comparison
+2024-11-04T09:35:01 - update dirichlet noise
+2024-11-04T16:00:57 - fix all-in detection
+2024-11-04T18:40:16 - fix hand evaluation bug
+2024-11-05T14:30:29 - fix batch normalization
+2024-11-06T14:36:43 - update range analysis
+2024-11-06T20:30:56 - refactor game loop
+2024-11-07T10:01:26 - fix time management
+2024-11-07T20:28:11 - fix edge case in search
+2024-11-07T18:43:39 - improve strategy computation
+2024-11-08T20:39:31 - update value network
+2024-11-08T17:42:42 - minor fixes
+2024-11-08T17:50:52 - fix distributed training sync
+2024-11-08T09:27:21 - add position evaluation
+2024-11-10T21:49:16 - add checkpoint saving
+2024-11-10T23:34:11 - add temperature scheduling
+2024-11-10T19:18:05 - fix policy head
+2024-11-10T13:42:10 - add logging
+2024-11-10T22:28:17 - fix poker platform integration
+2024-11-11T22:06:53 - fix tests
+2024-11-11T12:57:05 - optimize card encoding
+2024-11-11T22:13:31 - add position evaluation
+2024-11-11T15:27:06 - update self-play worker
+2024-11-11T17:21:33 - improve strategy computation
+2024-11-12T15:36:13 - add bluff frequency tuning
+2024-11-12T12:42:23 - refactor network architecture
+2024-11-12T09:07:06 - add pot odds calculation
+2024-11-12T20:59:19 - fix clock management
+2024-11-12T20:26:19 - refactor utils
+2024-11-12T12:58:20 - stability improvements
+2024-11-13T10:20:08 - add checkpoint saving
+2024-11-13T21:51:38 - code cleanup
+2024-11-13T14:18:05 - refactor utils
+2024-11-13T18:01:40 - fix card abstraction
+2024-11-13T16:39:18 - refactor trainer
+2024-11-13T16:06:24 - update MCCFR exploration
+2024-11-15T21:35:09 - add model comparison
+2024-11-15T15:03:25 - refactor utils
+2024-11-15T16:46:49 - improve opponent modeling
+2024-11-16T11:05:04 - improve session management
+2024-11-16T16:49:50 - fix information set tracking
+2024-11-17T11:42:40 - add pot odds calculation
+2024-11-17T23:18:03 - improve session management
+2024-11-18T21:58:15 - refactor encoding module
+2024-11-18T21:30:55 - fix checkpoint loading
+2024-11-18T22:02:47 - update value network
+2024-11-18T10:22:40 - fix leak detection
+2024-11-18T16:22:50 - fix clock management
+2024-11-19T22:30:57 - performance improvements
+2024-11-19T21:49:06 - optimize card encoding
+2024-11-19T16:44:13 - fix checkpoint loading
+2024-11-19T15:40:55 - improve session management
+2024-11-19T20:09:37 - improve action selection
+2024-11-19T19:32:45 - fix hand evaluation bug
+2024-11-19T13:03:53 - update bot logic
+2024-11-20T10:41:41 - clean up code
+2024-11-20T21:30:27 - fix leak detection
+2024-11-20T16:18:21 - fix fold threshold
+2024-11-20T20:09:21 - fix time management
+2024-11-21T14:49:35 - tune hyperparameters
+2024-11-21T13:09:16 - add position evaluation
+2024-11-21T13:30:47 - fix node expansion
+2024-11-21T11:05:30 - improve GTO convergence
+2024-11-22T10:21:39 - refactor network architecture
+2024-11-22T23:42:18 - fix tensor shapes
+2024-11-22T23:17:50 - add checkpoint saving
+2024-11-22T09:13:13 - add parallel search
+2024-11-22T23:04:16 - refactor encoding module
+2024-11-23T17:52:41 - update subgame solver
+2024-11-24T10:51:24 - update value network
+2024-11-24T15:34:59 - improve curriculum scheduling
+2024-11-24T18:30:10 - fix card abstraction
+2024-11-24T20:11:52 - update value network
+2024-11-25T21:03:17 - add logging
+2024-11-25T22:13:29 - optimize card encoding
+2024-11-25T12:52:28 - fix win rate tracking
+2024-11-25T21:27:25 - improve strategy computation
+2024-11-25T22:00:36 - update raise logic
+2024-11-26T13:46:24 - improve action selection
+2024-11-26T23:13:00 - refactor trainer
+2024-11-26T17:52:34 - improve action selection
+2024-11-27T11:44:12 - update training config
+2024-11-27T16:38:16 - improve self-play speed
+2024-11-27T19:25:06 - update search depth
+2024-11-27T17:46:30 - update EV calculation
+2024-11-27T16:56:32 - update value network
+2024-11-27T11:51:08 - refactor trainer
+2024-11-27T22:58:43 - refactor utils
+2024-11-28T21:35:31 - add reconnection logic
+2024-11-28T09:47:05 - improve GTO convergence
+2024-11-28T13:58:42 - add tests
+2024-11-28T23:32:11 - fix tests
+2024-11-28T11:33:18 - update bot logic
+2024-11-29T14:21:42 - improve postflop play
+2024-11-29T22:52:28 - fix card abstraction
+2024-11-29T11:19:55 - fix hand evaluation bug
+2024-12-01T20:29:09 - improve MCCFR iterations
+2024-12-01T23:11:52 - update MCCFR exploration
+2024-12-01T11:06:10 - add logging
+2024-12-01T14:04:31 - add hand analysis
+2024-12-01T09:08:04 - update training config
+2024-12-02T19:05:25 - fix edge case in search
+2024-12-02T19:46:28 - update value network
+2024-12-02T23:48:38 - fix bet sizing encoding
+2024-12-04T21:52:56 - add model comparison
+2024-12-04T23:53:16 - add checkpoint saving
+2024-12-04T16:38:11 - improve inference speed
+2024-12-04T15:03:20 - update training loop
+2024-12-05T13:45:19 - improve pruning
+2024-12-05T12:33:56 - update requirements
+2024-12-05T18:34:05 - add model comparison
+2024-12-05T16:19:21 - add checkpoint saving
+2024-12-07T09:57:09 - performance improvements
+2024-12-07T15:54:53 - update dirichlet noise
+2024-12-08T21:58:15 - update API calls
+2024-12-08T20:35:55 - update hand formatting
+2024-12-08T17:51:59 - add parallel search
+2024-12-08T18:54:51 - fix UCB formula
+2024-12-08T14:53:01 - fix node expansion
+2024-12-08T17:32:41 - fix edge case in search
+2024-12-09T13:01:07 - fix hand evaluation bug
+2024-12-09T20:46:45 - update dependencies
+2024-12-09T16:03:42 - update training loop
+2024-12-09T16:09:14 - minor fixes
+2024-12-10T19:08:52 - update bot logic
+2024-12-10T22:33:38 - add temperature scheduling
+2024-12-11T13:46:49 - add hand analysis
+2024-12-11T15:40:28 - update training loop
+2024-12-11T19:31:26 - fix distributed training sync
+2024-12-12T13:38:33 - add replay buffer
+2024-12-12T11:03:23 - fix win rate tracking
+2024-12-12T22:12:45 - update config
+2024-12-13T13:26:59 - improve curriculum scheduling
+2024-12-13T15:50:57 - add bluff frequency tuning
+2024-12-13T15:39:17 - update requirements
+2024-12-13T12:40:31 - refactor utils
+2024-12-13T16:45:30 - add variant support
+2024-12-14T13:17:11 - update EV calculation
+2024-12-14T22:53:49 - improve data pipeline
+2024-12-14T11:17:20 - fix bankroll tracking
+2024-12-14T14:05:15 - update requirements
+2024-12-14T19:18:17 - add temperature scheduling
+2024-12-14T19:12:22 - add parallel search
+2024-12-15T10:21:24 - fix batch normalization
+2024-12-15T10:33:00 - improve MCCFR iterations
+2024-12-15T18:24:49 - add arena evaluation
+2024-12-15T14:07:29 - improve neural network
+2024-12-16T23:37:22 - performance improvements
+2024-12-16T17:11:34 - fix learning rate schedule
+2024-12-16T13:45:56 - add pot odds calculation
+2024-12-16T14:34:55 - update training config
+2024-12-16T11:18:02 - update config
+2024-12-16T16:07:12 - update MCCFR exploration
+2024-12-17T19:12:19 - fix time management
+2024-12-17T13:02:41 - add variant support
+2024-12-17T19:56:25 - improve session management
+2024-12-18T09:09:45 - add bluff frequency tuning
+2024-12-19T19:28:31 - update EV calculation
+2024-12-19T10:20:35 - fix fold threshold
+2024-12-19T21:15:09 - update bot logic
+2024-12-19T16:02:03 - add reconnection logic
+2024-12-19T23:41:44 - improve curriculum scheduling
+2024-12-20T10:02:07 - add hand analysis
+2024-12-20T16:20:57 - fix hand evaluation bug
+2024-12-20T19:33:41 - update CFR solver parameters
+2024-12-20T16:48:27 - add arena evaluation
+2024-12-21T16:32:38 - add tests
+2024-12-22T15:25:49 - add parallel search
+2024-12-22T23:26:46 - fix exploitability calc
+2024-12-22T20:04:58 - update training loop
+2024-12-23T12:57:21 - add data augmentation
+2024-12-23T16:50:33 - improve opponent modeling
+2024-12-24T21:27:28 - update search depth
+2024-12-24T19:38:34 - add model comparison
+2024-12-24T17:52:18 - add replay buffer
+2024-12-25T12:12:26 - add reconnection logic
+2024-12-25T13:23:35 - fix policy head
+2024-12-25T10:17:46 - refactor utils
+2024-12-26T15:20:42 - add model comparison
+2024-12-26T18:53:31 - add preflop range support
+2024-12-26T16:29:44 - fix exploitability calc
+2024-12-26T21:04:55 - minor fixes
+2024-12-27T16:08:21 - fix all-in detection
+2024-12-27T17:35:38 - fix checkpoint loading
+2024-12-27T22:47:28 - update bot logic
+2024-12-27T09:26:11 - update raise logic
+2024-12-28T23:21:58 - improve neural network
+2024-12-28T10:39:37 - performance improvements
+2024-12-28T22:28:37 - add logging
+2024-12-28T12:35:32 - fix hand evaluation bug
+2024-12-29T14:22:59 - add checkpoint saving
+2024-12-29T19:33:02 - fix bankroll tracking
+2024-12-29T22:57:47 - fix tests
+2024-12-29T12:19:43 - fix timeout handling
+2024-12-29T19:40:47 - improve pruning
+2024-12-29T11:46:49 - add preflop range support
+2024-12-29T10:05:19 - fix leak detection
+2024-12-30T17:02:21 - add bluff frequency tuning
+2024-12-30T11:40:38 - fix leak detection
+2024-12-31T10:23:52 - fix batch normalization
+2024-12-31T14:14:00 - fix exploitability calc
+2024-12-31T15:56:22 - add hand analysis
+2025-01-01T19:56:19 - fix win rate tracking
+2025-01-01T20:42:02 - fix poker platform integration
+2025-01-01T15:12:59 - update config
+2025-01-01T16:52:32 - update docs
+2025-01-01T13:00:59 - fix information set tracking
+2025-01-04T12:27:46 - improve MCCFR iterations
+2025-01-04T19:24:53 - optimize card encoding
+2025-01-04T21:22:48 - update raise logic
+2025-01-04T10:26:01 - add arena evaluation
+2025-01-04T21:27:03 - code cleanup
+2025-01-04T14:48:08 - add arena evaluation
+2025-01-04T16:42:02 - refactor network architecture
+2025-01-05T10:46:08 - fix checkpoint loading
+2025-01-05T14:34:17 - bug fixes
+2025-01-05T12:53:43 - fix information set tracking
+2025-01-05T12:53:58 - refactor game loop
+2025-01-06T18:26:45 - update bot logic
+2025-01-08T14:45:44 - fix timeout handling
+2025-01-08T21:04:57 - fix action space encoding
+2025-01-08T14:44:38 - add logging
+2025-01-09T15:38:50 - fix time management
+2025-01-09T19:57:27 - add reconnection logic
+2025-01-09T23:15:07 - improve strategy computation
+2025-01-09T21:31:45 - fix time management
+2025-01-09T16:51:12 - add bluff frequency tuning
+2025-01-09T12:01:18 - update self-play worker
+2025-01-10T10:55:14 - update raise logic
+2025-01-10T21:48:45 - clean up code
+2025-01-10T21:10:20 - update dependencies
+2025-01-10T16:30:31 - clean up code
+2025-01-10T13:56:51 - add temperature scheduling
+2025-01-11T12:56:17 - fix exploitability calc
+2025-01-11T18:22:00 - update hand formatting
+2025-01-11T17:33:56 - fix gradient clipping
+2025-01-11T13:03:05 - improve curriculum scheduling
+2025-01-11T23:10:29 - update API calls
+2025-01-11T13:21:30 - add pot odds calculation
+2025-01-11T17:52:37 - fix card abstraction
+2025-01-12T13:03:39 - fix batch normalization
+2025-01-12T09:17:45 - update CFR solver parameters
+2025-01-12T21:04:08 - code cleanup
+2025-01-13T11:08:21 - improve session management
+2025-01-13T19:06:46 - bug fixes
+2025-01-13T14:35:29 - stability improvements
+2025-01-14T19:17:55 - update self-play worker
+2025-01-14T17:39:33 - bug fixes
+2025-01-14T19:41:00 - improve training stability
+2025-01-15T11:36:02 - improve GTO convergence
+2025-01-15T20:27:52 - update raise logic
+2025-01-15T23:45:29 - improve GTO convergence
+2025-01-16T10:42:22 - minor fixes
+2025-01-16T13:12:08 - fix timeout handling
+2025-01-17T18:54:52 - add bluff frequency tuning
+2025-01-17T11:57:42 - optimize card encoding
+2025-01-17T15:28:22 - fix clock management
+2025-01-17T09:08:58 - fix card abstraction
+2025-01-18T14:40:57 - improve training stability
+2025-01-18T15:10:52 - improve GTO convergence
+2025-01-18T19:18:25 - add pot odds calculation
+2025-01-18T15:38:01 - fix card abstraction
+2025-01-18T16:00:32 - fix learning rate schedule
+2025-01-21T19:57:04 - update arena scoring
+2025-01-21T23:25:06 - fix distributed training sync
+2025-01-22T17:40:03 - improve strategy computation
+2025-01-22T12:27:29 - clean up code
+2025-01-23T23:21:23 - fix UCB formula
+2025-01-23T23:43:56 - update bot logic
+2025-01-23T19:03:54 - fix checkpoint loading
+2025-01-24T23:16:39 - tune hyperparameters
+2025-01-24T22:54:13 - fix bet sizing encoding
+2025-01-24T12:36:39 - refactor trainer
+2025-01-25T09:36:18 - optimize card encoding
+2025-01-25T22:42:11 - fix batch normalization
+2025-01-26T13:00:26 - refactor utils
+2025-01-26T20:10:11 - fix gradient clipping
+2025-01-26T14:01:23 - add arena evaluation
+2025-01-26T12:56:37 - fix tensor shapes
+2025-01-26T23:06:58 - improve data pipeline
+2025-01-27T23:27:42 - add reconnection logic
+2025-01-27T20:53:46 - add hand analysis
+2025-01-27T17:58:18 - code cleanup
+2025-01-27T11:12:15 - update MCCFR exploration
+2025-01-27T23:54:22 - update subgame solver
+2025-01-28T16:27:39 - update dirichlet noise
+2025-01-28T18:48:18 - fix timeout handling
+2025-01-28T21:27:33 - fix time management
+2025-01-28T22:11:47 - add reconnection logic
+2025-01-28T13:40:37 - update config
+2025-01-29T15:39:16 - optimize card encoding
+2025-01-29T12:11:57 - fix batch normalization
+2025-01-29T14:30:34 - bug fixes
+2025-01-29T19:21:35 - update training config
+2025-01-30T18:42:16 - update dirichlet noise
+2025-01-30T20:46:18 - add tests
+2025-01-30T21:36:20 - fix action space encoding
+2025-01-30T17:02:55 - fix learning rate schedule
+2025-01-31T21:09:13 - fix tests
+2025-01-31T14:46:08 - update training loop
+2025-02-01T09:03:29 - update search depth
+2025-02-01T21:54:46 - improve inference speed
+2025-02-02T21:30:45 - add parallel search
+2025-02-02T21:06:04 - add checkpoint saving
+2025-02-03T15:42:28 - add position evaluation
+2025-02-03T23:21:04 - refactor game loop
+2025-02-03T12:54:53 - fix all-in detection
+2025-02-03T23:43:47 - update value network
+2025-02-03T10:38:40 - fix bankroll tracking
+2025-02-03T22:37:06 - fix checkpoint loading
+2025-02-03T14:41:36 - update arena scoring
+2025-02-04T11:59:16 - update docs
+2025-02-04T09:16:10 - add parallel search
+2025-02-04T10:15:20 - improve inference speed
+2025-02-05T10:21:38 - improve MCCFR iterations
+2025-02-05T14:31:35 - improve strategy computation
+2025-02-05T22:53:57 - add checkpoint saving
+2025-02-05T13:57:56 - update requirements
+2025-02-05T23:05:24 - improve data pipeline
+2025-02-05T09:40:01 - add replay buffer
+2025-02-06T09:57:22 - update subgame solver
+2025-02-06T21:46:27 - add position evaluation
+2025-02-06T14:41:41 - stability improvements
+2025-02-06T19:35:55 - fix node expansion
+2025-02-07T13:55:50 - fix poker platform integration
+2025-02-07T19:06:02 - improve MCCFR iterations
+2025-02-07T18:05:07 - fix poker platform integration
+2025-02-08T20:35:41 - add hand analysis
+2025-02-08T10:11:09 - update CFR solver parameters
+2025-02-08T22:11:11 - refactor trainer
+2025-02-08T21:56:57 - refactor utils
+2025-02-08T21:55:19 - add temperature scheduling
+2025-02-08T13:57:55 - update API calls
+2025-02-08T11:26:06 - minor fixes
+2025-02-09T09:16:48 - fix information set tracking
+2025-02-09T16:36:28 - add arena evaluation
+2025-02-09T09:20:59 - refactor trainer
+2025-02-09T23:51:55 - optimize card encoding
+2025-02-10T13:15:51 - refactor game loop
+2025-02-10T23:27:18 - refactor trainer
+2025-02-10T10:19:35 - fix timeout handling
+2025-02-10T09:34:17 - improve MCCFR iterations
+2025-02-10T15:44:25 - add variant support
+2025-02-10T23:01:58 - add replay buffer
+2025-02-10T20:03:22 - fix policy head
+2025-02-11T21:08:55 - update search depth
+2025-02-11T10:02:30 - add variant support
+2025-02-12T09:17:37 - stability improvements
+2025-02-12T21:24:05 - update dirichlet noise
+2025-02-12T22:46:06 - add temperature scheduling
+2025-02-12T22:16:44 - fix node expansion
+2025-02-12T20:31:30 - add temperature scheduling
+2025-02-12T15:20:17 - fix tests
+2025-02-13T15:21:50 - add position evaluation
+2025-02-13T16:15:28 - update hand formatting
+2025-02-13T18:32:48 - add replay buffer
+2025-02-13T11:09:30 - improve strategy computation
+2025-02-14T20:07:35 - refactor network architecture
+2025-02-14T13:43:34 - improve action selection
+2025-02-14T22:45:59 - add variant support
+2025-02-15T19:47:13 - improve strategy computation
+2025-02-15T13:38:18 - fix UCB formula
+2025-02-15T09:18:34 - fix tests
+2025-02-16T23:27:30 - update range analysis
+2025-02-16T21:36:51 - update arena scoring
+2025-02-17T23:50:58 - fix gradient clipping
+2025-02-17T19:23:15 - fix poker platform integration
+2025-02-17T19:35:59 - fix leak detection
+2025-02-17T12:51:38 - add temperature scheduling
+2025-02-18T10:45:22 - update subgame solver
+2025-02-18T10:26:35 - improve curriculum scheduling
+2025-02-18T21:58:40 - add temperature scheduling
+2025-02-18T18:41:58 - add arena evaluation
+2025-02-19T16:02:48 - update value network
+2025-02-19T17:57:05 - update CFR solver parameters
+2025-02-19T13:33:42 - improve training stability
+2025-02-19T19:22:15 - add parallel search
+2025-02-19T14:50:16 - add model comparison
+2025-02-19T19:08:40 - refactor trainer
+2025-02-19T15:47:07 - fix node expansion
+2025-02-20T20:49:27 - fix tests
+2025-02-20T15:59:47 - add parallel search
+2025-02-20T19:08:41 - add checkpoint saving
+2025-02-20T18:50:12 - fix bankroll tracking
+2025-02-21T11:20:54 - improve postflop play
+2025-02-21T12:25:55 - add logging
+2025-02-23T17:12:13 - fix time management
+2025-02-23T19:12:57 - fix action space encoding
+2025-02-24T13:10:23 - update bot logic
+2025-02-24T19:10:13 - improve data pipeline
+2025-02-24T21:19:55 - improve training stability
+2025-02-24T09:51:01 - fix tensor shapes
+2025-02-25T19:11:45 - update training config
+2025-02-25T09:34:29 - refactor game loop
+2025-02-25T16:36:35 - fix distributed training sync
+2025-02-26T09:49:45 - update dirichlet noise
+2025-02-26T16:42:36 - optimize memory usage
+2025-02-27T23:03:24 - add arena evaluation
+2025-02-27T09:41:19 - improve session management
+2025-02-27T19:17:59 - improve neural network
+2025-02-28T22:42:49 - improve MCCFR iterations
+2025-02-28T20:01:03 - fix poker platform integration
+2025-02-28T20:42:14 - tune hyperparameters
+2025-02-28T12:40:48 - add reconnection logic
+2025-02-28T20:23:20 - update requirements
+2025-03-01T17:45:51 - improve action selection
+2025-03-01T19:44:39 - update training config
+2025-03-01T09:29:47 - fix bet sizing encoding
+2025-03-01T19:06:11 - clean up code
+2025-03-02T15:35:37 - refactor trainer
+2025-03-02T20:22:06 - update CFR solver parameters
+2025-03-02T14:30:03 - fix exploitability calc
+2025-03-02T18:52:56 - update bot logic
+2025-03-03T11:53:25 - add hand analysis
+2025-03-03T22:46:28 - add position evaluation
+2025-03-03T09:03:38 - fix tensor shapes
+2025-03-03T20:27:23 - improve inference speed
+2025-03-03T10:40:04 - bug fixes
+2025-03-04T10:17:43 - update requirements
+2025-03-04T19:25:12 - update bot logic
+2025-03-04T18:32:23 - improve data pipeline
+2025-03-05T14:49:48 - fix win rate tracking
+2025-03-05T21:34:01 - fix batch normalization
+2025-03-05T14:48:51 - add logging
+2025-03-05T14:38:37 - improve strategy computation
+2025-03-06T09:12:30 - fix hand evaluation bug
+2025-03-06T23:35:02 - fix policy head
+2025-03-07T16:38:47 - add variant support
+2025-03-07T18:29:32 - fix card abstraction
+2025-03-08T19:28:31 - fix checkpoint loading
+2025-03-09T20:11:41 - update subgame solver
+2025-03-09T23:00:13 - improve self-play speed
+2025-03-09T12:35:59 - update MCCFR exploration
+2025-03-09T12:27:21 - update config
+2025-03-10T17:35:07 - stability improvements
+2025-03-10T13:18:11 - fix node expansion
+2025-03-10T13:20:57 - add checkpoint saving
+2025-03-11T10:24:38 - add parallel search
+2025-03-11T14:38:23 - bug fixes
+2025-03-11T22:28:02 - stability improvements
+2025-03-13T21:19:08 - clean up code
+2025-03-13T15:07:05 - bug fixes
+2025-03-13T17:02:12 - add tests
+2025-03-13T17:20:58 - refactor encoding module
+2025-03-14T23:46:02 - update training config
+2025-03-14T10:01:35 - bug fixes
+2025-03-14T21:29:57 - update dirichlet noise
+2025-03-14T14:20:28 - add checkpoint saving
+2025-03-15T16:50:15 - update hand formatting
+2025-03-15T16:32:03 - performance improvements
+2025-03-15T11:40:26 - update raise logic
+2025-03-15T16:51:42 - improve strategy computation
+2025-03-15T21:47:46 - fix bankroll tracking
+2025-03-16T11:06:26 - fix timeout handling
+2025-03-16T22:31:43 - add parallel search
+2025-03-16T10:08:08 - add data augmentation
+2025-03-16T13:12:14 - fix bankroll tracking
+2025-03-17T15:42:48 - fix card abstraction
+2025-03-17T15:02:28 - performance improvements
+2025-03-18T12:47:12 - update subgame solver
+2025-03-18T19:45:29 - add checkpoint saving
+2025-03-18T16:17:26 - fix UCB formula
+2025-03-18T21:16:46 - refactor encoding module
+2025-03-18T12:45:24 - fix gradient clipping
+2025-03-18T16:51:39 - tune hyperparameters
+2025-03-18T15:16:35 - optimize memory usage
+2025-03-19T17:07:15 - optimize card encoding
+2025-03-19T23:44:38 - optimize memory usage
+2025-03-19T15:21:59 - update range analysis
+2025-03-21T09:45:50 - add tests
+2025-03-21T12:00:22 - fix batch normalization
+2025-03-22T23:47:03 - fix clock management
+2025-03-22T11:29:11 - update MCCFR exploration
+2025-03-24T09:35:25 - add checkpoint saving
+2025-03-24T15:49:47 - refactor encoding module
+2025-03-25T16:42:30 - update bot logic
+2025-03-25T10:32:00 - fix policy head
+2025-03-26T09:16:56 - refactor utils
+2025-03-26T23:53:17 - improve neural network
+2025-03-26T23:22:41 - improve pruning
+2025-03-26T13:02:05 - fix node expansion
+2025-03-26T23:51:29 - fix batch normalization
+2025-03-27T23:28:07 - add tests
+2025-03-27T12:12:06 - improve strategy computation
+2025-03-27T11:00:42 - clean up code
+2025-03-28T18:27:39 - fix all-in detection
+2025-03-28T22:28:26 - add preflop range support
+2025-03-28T14:30:53 - tune hyperparameters
+2025-03-29T20:04:33 - minor fixes
+2025-03-30T12:25:43 - update range analysis
+2025-03-30T11:00:38 - add hand analysis
+2025-03-31T20:49:30 - improve training stability
+2025-03-31T21:14:46 - add variant support
+2025-04-01T13:59:59 - fix fold threshold
+2025-04-01T22:44:07 - add bluff frequency tuning
+2025-04-01T11:35:55 - improve training stability
+2025-04-01T13:57:46 - fix time management
+2025-04-01T13:06:30 - add logging
+2025-04-01T20:45:19 - add arena evaluation
+2025-04-01T21:56:35 - update subgame solver
+2025-04-02T09:47:08 - fix bankroll tracking
+2025-04-02T12:10:41 - add checkpoint saving
+2025-04-03T18:33:36 - fix learning rate schedule
+2025-04-03T11:28:43 - fix hand evaluation bug
+2025-04-03T15:52:05 - update EV calculation
+2025-04-03T20:13:00 - fix UCB formula
+2025-04-04T11:22:31 - fix distributed training sync
+2025-04-04T16:02:35 - fix bet sizing encoding
+2025-04-04T21:51:42 - fix clock management
+2025-04-04T20:42:17 - improve neural network
+2025-04-05T17:42:21 - update dirichlet noise
+2025-04-06T15:02:50 - improve pruning
+2025-04-06T15:16:03 - add hand analysis
+2025-04-06T18:04:44 - performance improvements
+2025-04-06T22:03:46 - update requirements
+2025-04-06T16:55:06 - improve training stability
+2025-04-07T20:28:13 - update CFR solver parameters
+2025-04-07T20:14:43 - update config
+2025-04-07T15:28:29 - fix exploitability calc
+2025-04-07T23:58:34 - fix fold threshold
+2025-04-07T16:58:26 - fix exploitability calc
+2025-04-08T14:38:02 - add parallel search
+2025-04-08T22:36:08 - update subgame solver
+2025-04-09T22:36:49 - fix information set tracking
+2025-04-10T17:56:39 - fix bankroll tracking
+2025-04-10T16:34:11 - update arena scoring
+2025-04-10T11:03:23 - update dirichlet noise
+2025-04-10T21:40:21 - update CFR solver parameters
+2025-04-11T12:00:04 - refactor network architecture
+2025-04-12T15:27:35 - update dirichlet noise
+2025-04-12T17:30:49 - fix gradient clipping
+2025-04-13T22:33:44 - add model comparison
+2025-04-13T11:10:53 - improve opponent modeling
+2025-04-13T16:06:45 - fix clock management
+2025-04-13T09:33:57 - add bluff frequency tuning
+2025-04-14T23:51:59 - fix card abstraction
+2025-04-14T19:31:19 - add logging
+2025-04-14T19:18:20 - update self-play worker
+2025-04-14T22:56:17 - add tests
+2025-04-15T15:06:47 - fix batch normalization
+2025-04-15T23:50:16 - fix time management
+2025-04-15T13:40:13 - fix batch normalization
+2025-04-15T14:11:40 - fix clock management
+2025-04-15T14:51:23 - improve inference speed
+2025-04-15T16:43:34 - improve data pipeline
+2025-04-16T19:04:33 - refactor encoding module
+2025-04-16T18:00:48 - add reconnection logic
+2025-04-16T15:10:48 - refactor network architecture
+2025-04-16T22:50:00 - add logging
+2025-04-16T15:19:38 - add tests
+2025-04-16T13:55:52 - improve curriculum scheduling
+2025-04-17T21:13:00 - fix all-in detection
+2025-04-17T12:00:33 - update MCCFR exploration
+2025-04-17T17:57:16 - improve MCCFR iterations
+2025-04-17T09:35:56 - improve pruning
+2025-04-18T19:45:16 - add logging
+2025-04-18T22:35:57 - add replay buffer
+2025-04-18T23:59:53 - update dirichlet noise
+2025-04-19T21:14:01 - update API calls
+2025-04-19T18:54:34 - update raise logic
+2025-04-19T18:22:29 - add variant support
+2025-04-19T22:12:26 - clean up code
+2025-04-20T14:00:16 - fix policy head
+2025-04-20T12:05:33 - fix bankroll tracking
+2025-04-20T23:40:43 - improve postflop play
+2025-04-20T09:28:18 - fix information set tracking
+2025-04-20T22:07:43 - fix fold threshold
+2025-04-20T09:26:22 - fix card abstraction
+2025-04-20T17:46:17 - add arena evaluation
+2025-04-21T22:36:28 - update hand formatting
+2025-04-21T17:56:20 - improve training stability
+2025-04-21T23:28:10 - fix tests
+2025-04-21T21:55:52 - improve MCCFR iterations
+2025-04-22T13:56:37 - improve action selection
+2025-04-22T23:37:53 - fix UCB formula
+2025-04-23T22:20:58 - fix timeout handling
+2025-04-23T18:52:44 - add arena evaluation
+2025-04-23T09:10:20 - fix node expansion
+2025-04-24T10:14:41 - update requirements
+2025-04-24T15:24:27 - fix hand evaluation bug
+2025-04-24T16:31:42 - fix exploitability calc
+2025-04-25T15:49:12 - add data augmentation
+2025-04-25T13:17:26 - improve neural network
+2025-04-25T23:53:55 - update arena scoring
+2025-04-26T10:33:52 - fix all-in detection
+2025-04-26T18:16:35 - minor fixes
+2025-04-26T16:44:16 - fix checkpoint loading
+2025-04-26T12:19:41 - stability improvements
+2025-04-26T14:55:55 - optimize card encoding
+2025-04-27T17:53:36 - update dirichlet noise
+2025-04-28T23:44:34 - add replay buffer
+2025-04-28T09:28:19 - fix fold threshold
+2025-04-28T20:36:27 - add preflop range support
+2025-04-28T20:06:13 - fix tests
+2025-04-29T17:25:04 - update training config
+2025-04-29T14:22:19 - update self-play worker
+2025-04-29T22:07:03 - update raise logic
+2025-04-29T13:57:57 - improve strategy computation
+2025-04-30T18:44:21 - add logging
+2025-04-30T15:56:11 - refactor trainer
+2025-04-30T10:01:47 - code cleanup
+2025-04-30T20:09:36 - improve MCCFR iterations
+2025-04-30T20:40:34 - refactor utils
+2025-05-01T14:43:22 - refactor trainer
+2025-05-01T20:46:57 - fix checkpoint loading
+2025-05-01T11:01:38 - improve session management
+2025-05-02T11:04:53 - improve training stability
+2025-05-02T18:32:40 - update range analysis
+2025-05-02T12:03:00 - clean up code
+2025-05-02T14:19:32 - update hand formatting
+2025-05-02T21:57:21 - minor fixes
+2025-05-02T23:39:11 - improve action selection
+2025-05-02T10:36:09 - improve opponent modeling
+2025-05-03T13:50:44 - update EV calculation
+2025-05-03T22:42:27 - improve inference speed
+2025-05-04T17:01:59 - update config
+2025-05-04T13:20:31 - update training config
+2025-05-04T22:28:49 - improve MCCFR iterations
+2025-05-04T23:27:37 - add preflop range support
+2025-05-04T20:12:45 - improve neural network
+2025-05-04T21:13:55 - fix clock management
+2025-05-05T18:07:40 - improve action selection
+2025-05-05T10:29:54 - update subgame solver
+2025-05-05T13:02:53 - improve curriculum scheduling
+2025-05-05T17:24:26 - improve opponent modeling
+2025-05-05T20:55:22 - minor fixes
+2025-05-06T17:49:38 - fix card abstraction
+2025-05-06T16:34:54 - fix gradient clipping
+2025-05-06T15:30:57 - add tests
+2025-05-06T18:28:55 - improve opponent modeling
+2025-05-07T15:40:55 - improve neural network
+2025-05-07T20:08:56 - add variant support
+2025-05-07T20:44:14 - fix edge case in search
+2025-05-07T15:03:37 - update hand formatting
+2025-05-07T21:21:25 - update CFR solver parameters
+2025-05-07T15:24:36 - update config
+2025-05-08T19:31:19 - improve MCCFR iterations
+2025-05-08T14:34:37 - update EV calculation
+2025-05-08T13:58:07 - add tests
+2025-05-08T09:49:55 - add model comparison
+2025-05-08T09:24:28 - add data augmentation
+2025-05-08T21:57:37 - fix fold threshold
+2025-05-09T14:51:38 - improve MCCFR iterations
+2025-05-09T21:33:33 - update range analysis
+2025-05-09T21:36:38 - fix all-in detection
+2025-05-10T21:41:02 - improve curriculum scheduling
+2025-05-10T11:20:41 - fix checkpoint loading
+2025-05-10T19:44:24 - update training config
+2025-05-11T16:59:24 - fix exploitability calc
+2025-05-12T17:15:11 - update hand formatting
+2025-05-12T10:14:15 - update CFR solver parameters
+2025-05-12T16:24:02 - fix bankroll tracking
+2025-05-13T21:11:41 - fix gradient clipping
+2025-05-13T16:20:24 - fix tests
+2025-05-14T18:46:13 - optimize card encoding
+2025-05-14T17:31:57 - update docs
+2025-05-14T11:51:52 - refactor encoding module
+2025-05-15T18:34:30 - fix hand evaluation bug
+2025-05-15T10:09:42 - add reconnection logic
+2025-05-15T12:03:57 - add hand analysis
+2025-05-15T14:12:35 - improve data pipeline
+2025-05-15T19:23:48 - fix tensor shapes
+2025-05-15T22:37:07 - update search depth
+2025-05-15T19:15:20 - stability improvements
+2025-05-16T18:49:32 - improve GTO convergence
+2025-05-16T23:12:52 - improve MCCFR iterations
+2025-05-16T11:43:18 - update training config
+2025-05-16T21:48:23 - update training config
+2025-05-17T23:20:23 - add parallel search
+2025-05-17T15:50:28 - clean up code
+2025-05-17T13:21:32 - improve opponent modeling
+2025-05-17T13:49:29 - fix hand evaluation bug
+2025-05-17T13:01:36 - fix all-in detection
+2025-05-18T19:17:22 - update config
+2025-05-18T23:34:34 - update config
+2025-05-18T13:46:42 - add position evaluation
+2025-05-18T22:38:23 - fix clock management
+2025-05-18T10:03:52 - fix leak detection
+2025-05-18T20:03:50 - improve pruning
+2025-05-18T10:27:49 - fix all-in detection
+2025-05-19T12:12:44 - fix UCB formula
+2025-05-19T23:08:01 - improve MCCFR iterations
+2025-05-19T13:21:38 - update self-play worker
+2025-05-19T11:05:59 - update subgame solver
+2025-05-20T15:21:49 - fix fold threshold
+2025-05-20T14:07:14 - fix fold threshold
+2025-05-20T20:35:23 - update range analysis
+2025-05-20T23:13:29 - update self-play worker
+2025-05-21T22:05:43 - add checkpoint saving
+2025-05-21T23:27:51 - add reconnection logic
+2025-05-21T16:41:12 - update docs
+2025-05-21T16:13:49 - code cleanup
+2025-05-21T16:00:49 - update arena scoring
+2025-05-22T09:05:33 - fix edge case in search
+2025-05-22T12:10:22 - update training loop
+2025-05-23T12:51:31 - fix leak detection
+2025-05-23T16:49:05 - add parallel search
+2025-05-24T20:16:06 - add replay buffer
+2025-05-24T13:31:46 - fix clock management
+2025-05-24T11:05:51 - fix fold threshold
+2025-05-24T23:10:33 - fix all-in detection
+2025-05-24T10:29:29 - fix all-in detection
+2025-05-24T14:47:35 - improve strategy computation
+2025-05-24T09:25:39 - update training loop
+2025-05-25T12:34:44 - fix information set tracking
+2025-05-25T15:02:28 - improve GTO convergence
+2025-05-25T11:19:58 - add arena evaluation
+2025-05-25T19:23:33 - add variant support
+2025-05-25T12:30:21 - fix fold threshold
+2025-05-25T23:08:15 - fix win rate tracking
+2025-05-26T15:44:51 - fix checkpoint loading
+2025-05-26T14:58:19 - minor fixes
+2025-05-26T11:34:39 - improve strategy computation
+2025-05-28T21:28:32 - add checkpoint saving
+2025-05-28T15:00:41 - add hand analysis
+2025-05-28T21:58:47 - refactor trainer
+2025-05-28T11:38:14 - add hand analysis
+2025-05-28T23:06:21 - add model comparison
+2025-05-29T20:06:42 - fix fold threshold
+2025-05-29T16:35:13 - update API calls
+2025-05-29T18:03:25 - improve inference speed
+2025-05-29T11:46:26 - minor fixes
+2025-05-30T22:58:40 - add variant support
+2025-05-30T20:23:33 - fix timeout handling
+2025-05-30T19:20:05 - add data augmentation
+2025-05-30T11:05:18 - add tests
+2025-05-30T22:23:46 - fix edge case in search
+2025-05-30T22:30:14 - optimize memory usage
+2025-05-31T14:16:48 - improve action selection
+2025-05-31T19:42:43 - fix bet sizing encoding
+2025-06-01T14:45:05 - improve data pipeline
+2025-06-01T23:43:07 - improve neural network
+2025-06-01T17:16:57 - improve action selection
+2025-06-02T18:21:27 - code cleanup
+2025-06-02T11:15:48 - improve pruning
+2025-06-02T18:34:28 - update search depth
+2025-06-03T12:03:20 - add logging
+2025-06-03T09:21:24 - add hand analysis
+2025-06-03T17:50:07 - update value network
+2025-06-03T18:39:01 - refactor utils
+2025-06-04T23:02:05 - fix checkpoint loading
+2025-06-04T14:30:54 - fix hand evaluation bug
+2025-06-04T09:13:11 - update value network
+2025-06-05T14:47:58 - fix bankroll tracking
+2025-06-05T23:22:53 - improve training stability
+2025-06-05T10:04:08 - update arena scoring
+2025-06-05T15:30:47 - improve postflop play
+2025-06-05T18:37:05 - fix gradient clipping
+2025-06-06T11:29:13 - fix timeout handling
+2025-06-06T11:27:56 - fix bankroll tracking
+2025-06-06T09:42:50 - fix information set tracking
+2025-06-07T16:24:53 - add temperature scheduling
+2025-06-07T17:20:23 - refactor trainer
+2025-06-07T20:36:43 - code cleanup
+2025-06-07T20:18:14 - code cleanup
+2025-06-08T19:35:16 - fix all-in detection
+2025-06-08T17:45:28 - add tests
+2025-06-08T17:18:13 - update MCCFR exploration
+2025-06-09T18:14:02 - update arena scoring
+2025-06-09T10:09:22 - fix tensor shapes
+2025-06-09T22:07:51 - stability improvements
+2025-06-10T23:25:38 - update EV calculation
+2025-06-10T16:57:19 - fix exploitability calc
+2025-06-10T13:21:54 - fix hand evaluation bug
+2025-06-10T22:22:29 - add temperature scheduling
+2025-06-11T14:17:07 - add position evaluation
+2025-06-11T23:04:45 - update MCCFR exploration
+2025-06-11T16:20:56 - optimize memory usage
+2025-06-12T15:23:39 - fix bet sizing encoding
+2025-06-12T10:40:58 - fix win rate tracking
+2025-06-12T17:18:03 - improve strategy computation
+2025-06-13T20:47:11 - add variant support
+2025-06-13T17:59:57 - fix UCB formula
+2025-06-13T09:44:10 - update raise logic
+2025-06-14T13:09:14 - refactor utils
+2025-06-14T09:59:08 - update training loop
+2025-06-16T18:02:55 - update training loop
+2025-06-16T13:54:46 - optimize memory usage
+2025-06-16T20:06:26 - fix policy head
+2025-06-16T14:49:29 - update API calls
+2025-06-17T15:06:07 - minor fixes
+2025-06-17T13:47:38 - fix bet sizing encoding
+2025-06-17T15:26:59 - fix bet sizing encoding
+2025-06-18T14:41:53 - add replay buffer
+2025-06-18T19:31:05 - add preflop range support
+2025-06-19T16:22:21 - fix card abstraction
+2025-06-19T23:45:30 - fix UCB formula
+2025-06-19T21:28:49 - refactor encoding module
+2025-06-19T23:35:33 - improve session management
+2025-06-20T23:04:27 - bug fixes
+2025-06-20T11:11:50 - fix batch normalization
+2025-06-20T17:34:16 - update requirements
+2025-06-20T12:04:32 - fix checkpoint loading
+2025-06-21T15:08:56 - fix UCB formula
+2025-06-21T23:02:41 - fix clock management
+2025-06-21T21:04:47 - update API calls
+2025-06-21T16:14:30 - update bot logic
+2025-06-22T12:01:31 - fix timeout handling
+2025-06-22T12:12:03 - minor fixes
+2025-06-22T11:27:40 - optimize card encoding
+2025-06-23T19:03:16 - optimize card encoding
+2025-06-23T15:07:58 - add hand analysis
+2025-06-23T22:58:25 - optimize memory usage
+2025-06-23T12:44:29 - update training loop
+2025-06-23T23:17:27 - fix bankroll tracking
+2025-06-23T15:02:31 - improve curriculum scheduling
+2025-06-23T11:38:21 - performance improvements
+2025-06-24T23:30:18 - add data augmentation
+2025-06-24T12:54:31 - fix learning rate schedule
+2025-06-24T14:49:47 - fix distributed training sync
+2025-06-24T20:00:01 - add position evaluation
+2025-06-24T16:13:18 - fix clock management
+2025-06-25T20:56:20 - fix hand evaluation bug
+2025-06-25T23:13:30 - add data augmentation
+2025-06-25T14:54:10 - add logging
+2025-06-25T13:25:09 - fix win rate tracking
+2025-06-25T09:30:13 - fix node expansion
+2025-06-25T10:05:35 - fix card abstraction
+2025-06-26T14:22:58 - refactor network architecture
+2025-06-26T22:54:04 - clean up code
+2025-06-26T12:35:59 - update training config
+2025-06-26T12:22:01 - update training loop
+2025-06-26T23:22:48 - update training config
+2025-06-27T10:54:14 - add hand analysis
+2025-06-27T14:18:49 - refactor trainer
+2025-06-27T12:10:53 - optimize memory usage
+2025-06-27T19:00:17 - add replay buffer
+2025-06-27T11:52:48 - update dependencies
+2025-06-27T12:13:04 - update training config
+2025-06-27T20:34:01 - tune hyperparameters
+2025-06-28T20:38:44 - improve self-play speed
+2025-06-28T23:03:39 - update search depth
+2025-06-28T13:17:27 - update range analysis
+2025-06-29T16:35:08 - improve pruning
+2025-06-29T17:21:33 - fix leak detection
+2025-06-29T11:29:22 - fix clock management
+2025-06-29T23:22:49 - add parallel search
+2025-06-30T19:10:11 - fix node expansion
+2025-06-30T17:31:42 - update requirements
+2025-07-01T18:04:50 - improve GTO convergence
+2025-07-01T12:14:04 - fix win rate tracking
+2025-07-02T11:25:51 - fix batch normalization
+2025-07-02T16:11:59 - improve strategy computation
+2025-07-03T19:41:05 - fix bankroll tracking
+2025-07-03T10:12:50 - add reconnection logic
+2025-07-03T14:19:05 - improve self-play speed
+2025-07-04T17:45:37 - code cleanup
+2025-07-05T21:51:22 - add replay buffer
+2025-07-05T21:15:56 - performance improvements
+2025-07-05T11:10:11 - add reconnection logic
+2025-07-05T20:38:52 - refactor encoding module
+2025-07-05T19:28:38 - add checkpoint saving
+2025-07-06T22:08:55 - add parallel search
+2025-07-06T17:18:14 - add pot odds calculation
+2025-07-07T17:03:40 - add position evaluation
+2025-07-07T15:19:47 - fix win rate tracking
+2025-07-07T14:38:26 - clean up code
+2025-07-07T19:49:02 - improve training stability
+2025-07-08T23:53:37 - improve pruning
+2025-07-08T12:06:25 - refactor encoding module
+2025-07-09T14:00:01 - add checkpoint saving
+2025-07-09T13:03:55 - stability improvements
+2025-07-09T14:12:20 - update dependencies
+2025-07-09T17:18:34 - add checkpoint saving
+2025-07-10T21:02:17 - fix learning rate schedule
+2025-07-10T10:35:14 - fix policy head
+2025-07-10T13:05:34 - fix information set tracking
+2025-07-10T20:23:08 - fix tests
+2025-07-10T23:05:12 - refactor network architecture
+2025-07-11T09:00:05 - update requirements
+2025-07-11T20:31:27 - fix fold threshold
+2025-07-11T19:40:28 - add reconnection logic
+2025-07-12T10:57:28 - fix action space encoding
+2025-07-12T09:37:51 - update range analysis
+2025-07-13T14:36:51 - improve training stability
+2025-07-13T22:20:11 - update range analysis
+2025-07-13T11:02:19 - minor fixes
+2025-07-13T10:24:30 - improve action selection
+2025-07-13T23:44:40 - fix gradient clipping
+2025-07-14T12:00:19 - fix win rate tracking
+2025-07-14T22:43:28 - add reconnection logic
+2025-07-14T13:58:43 - improve pruning
+2025-07-14T16:16:47 - fix policy head
+2025-07-15T19:06:07 - improve curriculum scheduling
+2025-07-15T13:09:57 - tune hyperparameters
+2025-07-15T16:25:45 - improve neural network
+2025-07-15T14:10:59 - optimize card encoding
+2025-07-15T20:11:32 - code cleanup
+2025-07-16T18:18:21 - fix exploitability calc
+2025-07-16T09:33:05 - fix card abstraction
+2025-07-16T11:28:31 - add bluff frequency tuning
+2025-07-17T13:05:20 - update range analysis
+2025-07-17T09:15:16 - fix learning rate schedule
+2025-07-17T22:31:11 - fix card abstraction
+2025-07-17T13:16:58 - update training loop
+2025-07-18T16:13:50 - fix hand evaluation bug
+2025-07-18T15:11:56 - fix distributed training sync
+2025-07-18T23:50:22 - update self-play worker
+2025-07-19T09:22:09 - fix checkpoint loading
+2025-07-19T17:40:03 - improve action selection
+2025-07-19T19:19:55 - fix learning rate schedule
+2025-07-19T16:49:53 - update self-play worker
+2025-07-20T09:17:24 - add reconnection logic
+2025-07-20T13:36:43 - fix bet sizing encoding
+2025-07-21T10:11:42 - add preflop range support
+2025-07-21T17:28:53 - add tests
+2025-07-21T23:39:05 - fix distributed training sync
+2025-07-21T10:23:30 - update raise logic
+2025-07-21T14:28:03 - fix tests
+2025-07-22T16:12:58 - improve data pipeline
+2025-07-23T13:15:37 - fix edge case in search
+2025-07-23T18:31:31 - add variant support
+2025-07-23T22:48:08 - fix time management
+2025-07-23T18:03:46 - fix checkpoint loading
+2025-07-24T22:54:07 - update requirements
+2025-07-24T13:04:23 - performance improvements
+2025-07-24T19:52:52 - improve GTO convergence
+2025-07-24T14:58:04 - code cleanup
+2025-07-24T12:51:37 - fix time management
+2025-07-24T14:37:18 - add variant support
+2025-07-24T10:14:48 - update range analysis
+2025-07-25T15:01:18 - add arena evaluation
+2025-07-25T12:15:57 - refactor encoding module
+2025-07-25T14:09:23 - refactor utils
+2025-07-25T23:41:31 - improve GTO convergence
+2025-07-27T09:32:22 - improve session management
+2025-07-28T23:43:27 - minor fixes
+2025-07-28T23:01:02 - fix clock management
+2025-07-28T11:01:24 - fix gradient clipping
+2025-07-28T11:44:03 - update training config
+2025-07-29T16:07:27 - fix distributed training sync
+2025-07-29T09:57:16 - update range analysis
+2025-07-29T13:36:12 - update config
+2025-07-29T19:49:21 - improve opponent modeling
+2025-07-29T22:14:36 - add bluff frequency tuning
+2025-07-30T09:08:33 - improve curriculum scheduling
+2025-07-30T12:18:04 - fix fold threshold
+2025-07-30T16:44:18 - fix card abstraction
+2025-07-30T12:51:50 - update dirichlet noise
+2025-07-30T12:44:33 - update docs
+2025-07-30T14:07:20 - fix action space encoding
+2025-07-31T10:18:18 - update bot logic
+2025-07-31T13:31:36 - fix card abstraction
+2025-07-31T22:39:09 - add checkpoint saving
+2025-07-31T16:42:41 - add tests
+2025-07-31T12:06:36 - improve GTO convergence
+2025-07-31T09:35:46 - fix information set tracking
+2025-07-31T22:04:07 - fix edge case in search
+2025-08-01T18:56:43 - fix gradient clipping
+2025-08-01T16:26:55 - fix exploitability calc
+2025-08-01T22:12:16 - add model comparison
+2025-08-01T18:46:50 - add pot odds calculation
+2025-08-01T20:50:33 - refactor encoding module
+2025-08-01T13:00:41 - fix card abstraction
+2025-08-01T11:42:18 - fix tensor shapes
+2025-08-02T11:35:57 - code cleanup
+2025-08-02T15:45:43 - optimize card encoding
+2025-08-03T17:57:24 - fix policy head
+2025-08-03T16:34:47 - update training loop
+2025-08-03T20:03:02 - add model comparison
+2025-08-03T21:15:41 - fix information set tracking
+2025-08-04T16:33:57 - refactor encoding module
+2025-08-04T11:02:01 - add variant support
+2025-08-04T23:28:55 - improve postflop play
+2025-08-04T16:54:18 - update hand formatting
+2025-08-04T11:40:30 - update value network
+2025-08-04T17:23:27 - fix bet sizing encoding
+2025-08-05T13:42:36 - fix all-in detection
+2025-08-05T14:11:08 - refactor encoding module
+2025-08-05T16:07:38 - fix time management
+2025-08-07T09:38:47 - add reconnection logic
+2025-08-07T10:35:09 - add hand analysis
+2025-08-07T10:26:38 - refactor game loop
+2025-08-07T23:25:57 - update search depth
+2025-08-08T18:17:46 - fix poker platform integration
+2025-08-08T12:07:40 - update self-play worker
+2025-08-08T12:28:39 - refactor game loop
+2025-08-08T17:04:01 - add arena evaluation
+2025-08-08T09:37:00 - fix learning rate schedule
+2025-08-08T13:23:32 - improve GTO convergence
+2025-08-09T09:48:19 - refactor encoding module
+2025-08-09T14:00:58 - update subgame solver
+2025-08-10T18:52:14 - add preflop range support
+2025-08-10T16:01:06 - performance improvements
+2025-08-10T13:08:21 - fix policy head
+2025-08-10T15:20:53 - improve pruning
+2025-08-10T19:27:20 - fix win rate tracking
+2025-08-10T12:54:54 - fix distributed training sync
+2025-08-10T11:34:32 - update raise logic
+2025-08-11T17:08:29 - improve curriculum scheduling
+2025-08-11T21:05:36 - fix card abstraction
+2025-08-11T13:44:02 - fix leak detection
+2025-08-12T20:24:45 - add bluff frequency tuning
+2025-08-13T17:06:16 - tune hyperparameters
+2025-08-13T17:07:00 - update EV calculation
+2025-08-14T21:16:24 - fix time management
+2025-08-14T15:25:57 - improve postflop play
+2025-08-14T17:54:27 - add hand analysis
+2025-08-14T11:09:48 - fix clock management
+2025-08-14T14:29:45 - fix leak detection
+2025-08-14T11:52:35 - add bluff frequency tuning
+2025-08-15T19:55:48 - fix batch normalization
+2025-08-15T20:02:01 - minor fixes
+2025-08-15T18:20:57 - add bluff frequency tuning
+2025-08-15T22:52:30 - update training loop
+2025-08-15T19:04:54 - performance improvements
+2025-08-15T20:20:54 - improve action selection
+2025-08-16T14:21:57 - fix node expansion
+2025-08-16T14:41:55 - fix timeout handling
+2025-08-16T20:15:16 - improve session management
+2025-08-16T13:43:51 - performance improvements
+2025-08-17T23:32:08 - add replay buffer
+2025-08-17T21:41:53 - add pot odds calculation
+2025-08-17T13:17:14 - update bot logic
+2025-08-17T10:39:35 - update hand formatting
+2025-08-17T18:44:58 - add model comparison
+2025-08-18T13:55:29 - fix gradient clipping
+2025-08-18T20:22:14 - optimize memory usage
+2025-08-18T16:35:56 - add logging
+2025-08-18T21:19:27 - fix bankroll tracking
+2025-08-18T14:13:27 - fix distributed training sync
+2025-08-18T17:20:44 - add data augmentation
+2025-08-18T18:27:07 - add replay buffer
+2025-08-19T22:17:20 - add model comparison
+2025-08-19T21:53:56 - optimize card encoding
+2025-08-19T16:46:26 - improve data pipeline
+2025-08-20T21:05:03 - code cleanup
+2025-08-20T12:40:48 - add preflop range support
+2025-08-20T13:10:35 - code cleanup
+2025-08-21T21:55:58 - fix hand evaluation bug
+2025-08-22T11:01:37 - update arena scoring
+2025-08-22T21:00:05 - add arena evaluation
+2025-08-22T10:56:10 - improve session management
+2025-08-23T13:49:02 - add reconnection logic
+2025-08-23T20:28:53 - update dependencies
+2025-08-23T12:21:57 - performance improvements
+2025-08-23T13:17:39 - improve action selection
+2025-08-23T22:44:41 - update value network
+2025-08-24T12:10:31 - update EV calculation
+2025-08-24T23:55:42 - improve curriculum scheduling
+2025-08-24T12:47:49 - add bluff frequency tuning
+2025-08-24T15:35:41 - improve data pipeline
+2025-08-25T11:19:27 - fix hand evaluation bug
+2025-08-25T11:24:54 - add model comparison
+2025-08-25T21:02:28 - fix poker platform integration
+2025-08-25T19:01:25 - update EV calculation
+2025-08-25T22:53:47 - update bot logic
+2025-08-27T11:35:23 - add replay buffer
+2025-08-28T19:54:44 - fix checkpoint loading
+2025-08-28T22:25:54 - add pot odds calculation
+2025-08-28T18:58:50 - tune hyperparameters
+2025-08-28T16:31:46 - fix exploitability calc
+2025-08-28T14:18:41 - fix poker platform integration
+2025-08-28T21:01:02 - fix gradient clipping
+2025-08-28T10:33:33 - update hand formatting
+2025-08-29T20:45:01 - update self-play worker
+2025-08-29T18:36:12 - fix information set tracking
+2025-08-29T09:56:56 - fix exploitability calc
+2025-08-30T18:12:51 - fix card abstraction
+2025-08-30T22:10:32 - update MCCFR exploration
+2025-08-31T11:39:57 - add reconnection logic
+2025-08-31T21:31:11 - improve inference speed
+2025-08-31T19:26:43 - improve action selection
+2025-08-31T13:13:38 - improve strategy computation
+2025-08-31T19:23:39 - improve strategy computation
+2025-09-01T14:22:26 - tune hyperparameters
+2025-09-01T19:00:51 - fix tests
+2025-09-01T21:04:43 - update API calls
+2025-09-01T22:45:07 - update config
+2025-09-01T09:54:39 - add arena evaluation
+2025-09-01T22:04:37 - update config
+2025-09-03T15:27:40 - fix clock management
+2025-09-03T15:34:05 - update training config
+2025-09-03T15:33:36 - fix edge case in search
+2025-09-05T09:35:29 - fix win rate tracking
+2025-09-05T21:25:13 - fix bankroll tracking
+2025-09-05T22:01:34 - refactor trainer
+2025-09-05T22:23:44 - update value network
+2025-09-05T18:50:07 - update range analysis
+2025-09-05T22:11:18 - code cleanup
+2025-09-06T16:53:03 - fix UCB formula
+2025-09-07T23:33:34 - update hand formatting
+2025-09-07T21:56:53 - stability improvements
+2025-09-07T14:39:57 - fix tests
+2025-09-08T22:02:36 - improve curriculum scheduling
+2025-09-08T20:04:27 - improve opponent modeling
+2025-09-08T10:20:39 - fix bankroll tracking
+2025-09-08T09:55:33 - fix win rate tracking
+2025-09-08T15:57:37 - fix all-in detection
+2025-09-09T16:30:23 - improve strategy computation
+2025-09-09T19:54:56 - update bot logic
+2025-09-09T13:15:33 - fix all-in detection
+2025-09-09T20:29:32 - fix exploitability calc
+2025-09-10T13:51:13 - fix card abstraction
+2025-09-10T13:12:06 - update API calls
+2025-09-10T19:58:59 - fix bet sizing encoding
+2025-09-10T17:17:01 - add temperature scheduling
+2025-09-10T13:46:45 - add reconnection logic
+2025-09-10T14:40:27 - fix bankroll tracking
+2025-09-11T13:11:02 - update API calls
+2025-09-11T17:21:36 - add tests
+2025-09-11T15:00:29 - fix hand evaluation bug
+2025-09-11T16:16:16 - improve inference speed
+2025-09-11T14:34:40 - update docs
+2025-09-11T19:39:14 - fix leak detection
+2025-09-12T14:38:33 - improve action selection
+2025-09-12T20:20:38 - refactor network architecture
+2025-09-12T12:36:24 - add variant support
+2025-09-12T18:11:21 - update EV calculation
+2025-09-13T14:13:03 - performance improvements
+2025-09-13T20:10:10 - fix node expansion
+2025-09-13T13:42:34 - update training config
+2025-09-13T09:56:15 - update MCCFR exploration
+2025-09-14T21:55:19 - update dependencies
+2025-09-14T12:56:04 - improve self-play speed
+2025-09-14T11:16:21 - fix leak detection
+2025-09-15T09:23:39 - add parallel search
+2025-09-15T16:12:08 - fix fold threshold
+2025-09-16T20:03:05 - update value network
+2025-09-16T09:04:25 - improve opponent modeling
+2025-09-16T12:24:27 - fix bankroll tracking
+2025-09-16T14:42:26 - add logging
+2025-09-16T17:54:33 - improve MCCFR iterations
+2025-09-16T23:45:55 - fix tests
+2025-09-16T20:43:39 - update self-play worker
+2025-09-17T14:28:35 - fix edge case in search
+2025-09-17T23:28:39 - add tests
+2025-09-17T21:51:14 - update dirichlet noise
+2025-09-17T09:50:42 - fix poker platform integration
+2025-09-17T21:47:54 - add data augmentation
+2025-09-17T12:58:32 - update CFR solver parameters
+2025-09-18T18:36:28 - improve MCCFR iterations
+2025-09-18T22:25:14 - add preflop range support
+2025-09-18T10:02:04 - fix bankroll tracking
+2025-09-18T11:25:11 - update dirichlet noise
+2025-09-18T20:09:59 - improve postflop play
+2025-09-19T16:28:22 - add tests
+2025-09-19T16:18:16 - fix clock management
+2025-09-19T23:23:07 - fix edge case in search
+2025-09-20T09:31:32 - minor fixes
+2025-09-20T09:42:21 - fix information set tracking
+2025-09-20T09:47:33 - update raise logic
+2025-09-20T18:22:03 - update search depth
+2025-09-22T09:51:43 - update EV calculation
+2025-09-22T10:55:02 - improve postflop play
+2025-09-22T17:44:01 - update subgame solver
+2025-09-23T09:24:48 - update hand formatting
+2025-09-23T12:18:16 - fix poker platform integration
+2025-09-23T17:35:34 - update raise logic
+2025-09-23T10:24:03 - update subgame solver
+2025-09-23T16:43:12 - performance improvements
+2025-09-23T21:17:41 - fix fold threshold
+2025-09-24T14:43:54 - update hand formatting
+2025-09-24T14:01:40 - improve neural network
+2025-09-24T15:56:54 - update bot logic
+2025-09-25T20:04:35 - fix batch normalization
+2025-09-25T13:22:08 - update search depth
+2025-09-25T23:20:19 - fix win rate tracking
+2025-09-27T13:30:36 - fix timeout handling
+2025-09-27T15:37:52 - update API calls
+2025-09-27T23:53:38 - fix UCB formula
+2025-09-27T14:26:15 - add preflop range support
+2025-09-28T14:51:06 - fix win rate tracking
+2025-09-29T22:22:56 - clean up code
+2025-09-29T13:30:36 - fix poker platform integration
+2025-09-29T18:08:11 - fix distributed training sync
+2025-09-29T20:59:37 - refactor game loop
+2025-09-30T21:19:19 - improve postflop play
+2025-09-30T14:28:57 - improve strategy computation
+2025-09-30T09:07:42 - fix action space encoding
+2025-09-30T20:07:05 - refactor utils
+2025-09-30T17:22:40 - update raise logic
+2025-10-01T19:28:15 - update training loop
+2025-10-01T11:14:01 - update API calls
+2025-10-02T20:40:00 - refactor game loop
+2025-10-03T14:39:19 - performance improvements
+2025-10-03T10:16:59 - fix edge case in search
+2025-10-03T19:15:04 - update training loop
+2025-10-03T18:32:58 - fix poker platform integration
+2025-10-03T21:20:40 - optimize memory usage
+2025-10-03T11:32:43 - fix leak detection
+2025-10-04T18:31:57 - add tests
+2025-10-05T18:21:53 - update search depth
+2025-10-05T23:24:41 - improve action selection
+2025-10-06T19:59:19 - code cleanup
+2025-10-06T10:51:43 - optimize card encoding
+2025-10-06T22:51:14 - update CFR solver parameters
+2025-10-07T23:04:55 - update self-play worker
+2025-10-07T10:54:45 - fix tests
+2025-10-07T14:21:56 - update training loop
+2025-10-08T16:10:34 - fix policy head
+2025-10-08T20:23:44 - improve MCCFR iterations
+2025-10-08T14:22:56 - improve opponent modeling
+2025-10-09T20:51:03 - clean up code
+2025-10-09T15:52:48 - improve pruning
+2025-10-09T21:39:53 - add parallel search
+2025-10-10T12:41:22 - refactor trainer
+2025-10-10T23:22:29 - update EV calculation
+2025-10-10T23:06:52 - refactor game loop
+2025-10-10T22:08:08 - improve action selection
+2025-10-11T17:51:15 - update raise logic
+2025-10-11T19:00:20 - update dependencies
+2025-10-11T09:04:18 - update raise logic
+2025-10-11T17:37:47 - update EV calculation
+2025-10-11T11:50:20 - add preflop range support
+2025-10-11T19:02:16 - update range analysis
+2025-10-11T14:15:30 - update EV calculation
+2025-10-12T22:00:26 - update docs
+2025-10-12T18:06:01 - improve training stability
+2025-10-13T23:32:55 - clean up code
+2025-10-13T23:44:30 - fix checkpoint loading
+2025-10-13T21:35:38 - fix information set tracking
+2025-10-13T14:50:20 - add position evaluation
+2025-10-14T09:20:19 - improve action selection
+2025-10-14T15:05:02 - add bluff frequency tuning
+2025-10-14T11:43:13 - update range analysis
+2025-10-15T11:02:49 - improve neural network
+2025-10-15T14:27:21 - add reconnection logic
+2025-10-15T14:00:37 - improve postflop play
+2025-10-19T12:53:37 - fix card abstraction
+2025-10-19T21:08:19 - update MCCFR exploration
+2025-10-19T23:32:18 - fix tensor shapes
+2025-10-19T15:59:49 - add tests
+2025-10-19T12:00:10 - fix distributed training sync
+2025-10-19T19:15:24 - fix bet sizing encoding
+2025-10-20T18:44:33 - fix tensor shapes
+2025-10-20T20:29:42 - fix distributed training sync
+2025-10-20T11:41:12 - fix bet sizing encoding
+2025-10-20T09:29:57 - fix win rate tracking
+2025-10-20T19:17:28 - update subgame solver
+2025-10-20T20:44:41 - fix policy head
+2025-10-20T11:20:42 - update requirements
+2025-10-21T20:57:09 - fix tensor shapes
+2025-10-21T14:22:29 - update subgame solver
+2025-10-21T14:52:55 - fix tests
+2025-10-22T10:58:30 - update requirements
+2025-10-22T17:17:08 - fix timeout handling
+2025-10-22T13:18:57 - fix clock management
+2025-10-22T16:52:59 - fix tensor shapes
+2025-10-22T11:34:38 - update raise logic
+2025-10-23T19:48:38 - update requirements
+2025-10-23T13:47:49 - add arena evaluation
+2025-10-23T21:46:04 - refactor trainer
+2025-10-23T22:47:12 - optimize memory usage
+2025-10-23T09:43:45 - fix learning rate schedule
+2025-10-23T23:17:59 - fix learning rate schedule
+2025-10-23T19:08:50 - add temperature scheduling
+2025-10-24T09:54:41 - fix clock management
+2025-10-24T11:36:34 - update EV calculation
+2025-10-24T12:21:56 - update training config
+2025-10-24T17:35:11 - fix bankroll tracking
+2025-10-25T22:04:18 - fix all-in detection
+2025-10-25T21:27:59 - improve data pipeline
+2025-10-25T22:33:14 - add bluff frequency tuning
+2025-10-25T23:53:12 - fix UCB formula
+2025-10-25T12:19:09 - add temperature scheduling
+2025-10-26T11:02:08 - refactor encoding module
+2025-10-26T20:42:53 - add arena evaluation
+2025-10-26T13:29:43 - fix policy head
+2025-10-26T14:11:48 - add tests
+2025-10-26T09:18:04 - update self-play worker
+2025-10-26T21:25:24 - code cleanup
+2025-10-26T13:04:16 - update self-play worker
+2025-10-27T18:31:58 - fix hand evaluation bug
+2025-10-27T11:50:09 - refactor encoding module
+2025-10-27T22:13:03 - tune hyperparameters
+2025-10-28T10:19:27 - fix edge case in search
+2025-10-28T10:42:02 - fix gradient clipping
+2025-10-29T20:07:28 - add model comparison
+2025-10-29T16:09:35 - fix distributed training sync
+2025-10-29T21:54:20 - refactor utils
+2025-10-30T17:56:51 - refactor utils
+2025-10-30T17:57:54 - fix bankroll tracking
+2025-10-31T20:14:47 - fix tensor shapes
+2025-10-31T17:18:38 - add model comparison
+2025-10-31T21:42:04 - improve self-play speed
+2025-11-01T09:03:18 - refactor encoding module
+2025-11-01T13:02:39 - fix timeout handling
+2025-11-01T17:36:41 - add checkpoint saving
+2025-11-01T19:01:20 - refactor network architecture
+2025-11-01T20:23:42 - improve MCCFR iterations
+2025-11-01T19:14:08 - code cleanup
+2025-11-02T21:07:06 - add parallel search
+2025-11-03T15:20:48 - fix checkpoint loading
+2025-11-03T12:50:13 - update value network
+2025-11-03T17:35:36 - fix batch normalization
+2025-11-03T09:17:41 - update EV calculation
+2025-11-04T15:15:59 - add arena evaluation
+2025-11-04T09:35:02 - improve session management
+2025-11-04T15:43:29 - update API calls
+2025-11-04T20:22:52 - update training config
+2025-11-05T18:52:46 - improve training stability
+2025-11-05T20:41:16 - fix bankroll tracking
+2025-11-05T17:58:21 - improve GTO convergence
+2025-11-06T13:49:03 - fix gradient clipping
+2025-11-06T20:14:27 - update dirichlet noise
+2025-11-06T16:12:33 - update CFR solver parameters
+2025-11-07T10:11:27 - update range analysis
+2025-11-07T20:05:33 - add arena evaluation
+2025-11-07T11:14:20 - update bot logic
+2025-11-07T21:25:41 - update training loop
+2025-11-08T18:30:53 - add arena evaluation
+2025-11-08T16:16:43 - add tests
+2025-11-09T19:50:05 - refactor encoding module
+2025-11-09T14:36:26 - fix exploitability calc
+2025-11-09T13:17:25 - fix hand evaluation bug
+2025-11-09T22:21:31 - refactor encoding module
+2025-11-09T21:30:39 - improve action selection
+2025-11-09T09:11:04 - fix time management
+2025-11-09T22:15:42 - improve action selection
+2025-11-10T16:49:26 - update docs
+2025-11-10T19:08:19 - fix UCB formula
+2025-11-10T17:39:01 - add bluff frequency tuning
+2025-11-12T13:29:16 - fix action space encoding
+2025-11-12T19:36:20 - minor fixes
+2025-11-12T20:42:30 - fix UCB formula
+2025-11-12T09:27:45 - improve curriculum scheduling
+2025-11-13T12:26:39 - fix batch normalization
+2025-11-13T12:18:48 - add variant support
+2025-11-14T22:57:09 - refactor network architecture
+2025-11-14T16:47:57 - fix hand evaluation bug
+2025-11-15T22:06:29 - code cleanup
+2025-11-15T10:00:10 - improve training stability
+2025-11-15T18:02:29 - stability improvements
+2025-11-16T17:12:42 - fix hand evaluation bug
+2025-11-16T23:13:09 - add checkpoint saving
+2025-11-16T21:15:25 - clean up code
+2025-11-16T11:23:51 - fix gradient clipping
+2025-11-16T19:14:38 - update subgame solver
+2025-11-16T23:47:39 - add preflop range support
+2025-11-17T14:53:09 - stability improvements
+2025-11-17T16:17:33 - fix policy head
+2025-11-17T16:21:26 - add checkpoint saving
+2025-11-17T10:22:57 - update CFR solver parameters
+2025-11-18T10:33:27 - fix node expansion
+2025-11-18T16:10:23 - tune hyperparameters
+2025-11-18T12:53:46 - update dependencies
+2025-11-18T23:29:23 - refactor utils
+2025-11-18T19:48:44 - improve pruning
+2025-11-18T19:40:44 - fix all-in detection
+2025-11-18T22:59:53 - fix checkpoint loading
+2025-11-19T17:25:18 - fix gradient clipping
+2025-11-19T11:22:20 - improve session management
+2025-11-19T17:02:26 - fix gradient clipping
+2025-11-21T16:39:24 - add variant support
+2025-11-22T11:47:48 - improve curriculum scheduling
+2025-11-22T17:02:30 - update raise logic
+2025-11-22T10:10:28 - update training config
+2025-11-22T11:21:43 - fix bankroll tracking
+2025-11-22T18:07:03 - fix gradient clipping
+2025-11-22T13:11:49 - fix tests
+2025-11-22T23:09:25 - refactor utils
+2025-11-23T17:53:07 - update raise logic
+2025-11-23T16:40:50 - update raise logic
+2025-11-23T23:25:43 - code cleanup
+2025-11-23T19:26:07 - fix information set tracking
+2025-11-23T19:11:25 - optimize memory usage
+2025-11-24T16:00:09 - fix bankroll tracking
+2025-11-25T12:01:27 - fix action space encoding
+2025-11-25T17:34:48 - fix leak detection
+2025-11-25T14:09:16 - add logging
+2025-11-25T12:06:26 - update arena scoring
+2025-11-25T11:35:27 - improve postflop play
+2025-11-25T15:49:19 - fix gradient clipping
+2025-11-27T20:45:18 - add variant support
+2025-11-27T22:12:31 - update training loop
+2025-11-27T17:04:09 - minor fixes
+2025-11-27T21:05:02 - improve training stability
+2025-11-27T18:54:17 - fix action space encoding
+2025-11-27T19:08:36 - add preflop range support
+2025-11-28T18:09:27 - improve neural network
+2025-11-28T09:46:58 - update training loop
+2025-11-28T14:29:49 - performance improvements
+2025-11-28T20:43:03 - performance improvements
+2025-11-29T19:11:21 - add replay buffer
+2025-11-29T19:19:17 - fix UCB formula
+2025-11-29T15:27:50 - add bluff frequency tuning
+2025-11-29T23:26:11 - update search depth
+2025-11-29T20:52:14 - fix batch normalization
+2025-11-30T18:05:57 - fix learning rate schedule
+2025-11-30T22:49:32 - add data augmentation
+2025-11-30T16:26:57 - fix clock management
+2025-11-30T10:37:43 - refactor network architecture
+2025-11-30T20:53:30 - update subgame solver
+2025-11-30T22:13:32 - clean up code
+2025-12-01T21:36:08 - fix node expansion
+2025-12-01T22:05:07 - fix gradient clipping
+2025-12-01T18:55:50 - minor fixes
+2025-12-02T17:15:29 - add position evaluation
+2025-12-02T22:35:28 - fix win rate tracking
+2025-12-02T10:43:33 - fix distributed training sync
+2025-12-02T19:51:45 - fix win rate tracking
+2025-12-03T09:16:56 - update docs
+2025-12-03T10:53:33 - update subgame solver
+2025-12-03T16:35:11 - fix leak detection
+2025-12-04T13:37:50 - improve opponent modeling
+2025-12-04T11:52:35 - fix all-in detection
+2025-12-04T11:47:31 - fix policy head
+2025-12-04T10:17:18 - improve MCCFR iterations
+2025-12-04T16:00:00 - fix action space encoding
+2025-12-05T14:47:18 - fix distributed training sync
+2025-12-05T15:54:05 - improve data pipeline
+2025-12-05T09:47:20 - update value network
+2025-12-06T10:14:58 - improve session management
+2025-12-06T23:11:47 - fix action space encoding
+2025-12-06T10:03:02 - improve pruning
+2025-12-06T09:21:59 - code cleanup
+2025-12-06T10:19:33 - fix checkpoint loading
+2025-12-06T09:31:21 - fix distributed training sync
+2025-12-07T21:30:04 - fix card abstraction
+2025-12-07T10:20:17 - update hand formatting
+2025-12-07T13:07:25 - fix exploitability calc
+2025-12-08T23:58:44 - clean up code
+2025-12-08T16:34:37 - add preflop range support
+2025-12-08T14:57:11 - improve training stability
+2025-12-08T18:07:34 - update dependencies
+2025-12-10T19:39:22 - update dirichlet noise
+2025-12-10T12:13:30 - minor fixes
+2025-12-10T21:51:39 - add preflop range support
+2025-12-10T21:51:34 - fix timeout handling
+2025-12-10T10:58:59 - update hand formatting
+2025-12-10T12:24:36 - fix timeout handling
+2025-12-11T13:11:58 - fix checkpoint loading
+2025-12-11T09:45:15 - update search depth
+2025-12-12T18:56:20 - update value network
+2025-12-12T10:57:10 - update MCCFR exploration
+2025-12-12T22:43:34 - improve postflop play
+2025-12-12T11:45:09 - fix leak detection
+2025-12-12T21:34:04 - update raise logic
+2025-12-12T22:48:49 - improve pruning
+2025-12-13T10:18:21 - improve postflop play
+2025-12-13T14:41:58 - update value network
+2025-12-14T16:26:57 - fix checkpoint loading
+2025-12-14T12:44:50 - improve opponent modeling
+2025-12-14T13:20:03 - stability improvements
+2025-12-14T11:38:06 - improve action selection
+2025-12-14T16:13:18 - refactor trainer
+2025-12-15T13:06:58 - fix win rate tracking
+2025-12-15T11:01:08 - update arena scoring
+2025-12-15T16:53:48 - add hand analysis
+2025-12-15T22:52:03 - improve opponent modeling
+2025-12-16T19:26:54 - update hand formatting
+2025-12-16T21:09:26 - fix tests
+2025-12-16T19:51:56 - update arena scoring
+2025-12-16T22:20:07 - add tests
+2025-12-17T09:36:30 - add checkpoint saving
+2025-12-18T13:26:22 - optimize card encoding
+2025-12-18T23:55:13 - improve postflop play
+2025-12-20T15:34:20 - improve self-play speed
+2025-12-20T19:54:43 - improve curriculum scheduling
+2025-12-21T20:40:41 - fix bankroll tracking
+2025-12-21T20:21:29 - refactor utils
+2025-12-22T13:05:47 - fix bankroll tracking
+2025-12-22T10:44:32 - stability improvements
+2025-12-22T15:53:50 - update training loop
+2025-12-22T22:35:26 - update bot logic
+2025-12-23T17:31:16 - fix leak detection
+2025-12-23T09:21:32 - fix time management
+2025-12-23T16:59:32 - fix tensor shapes
+2025-12-23T23:34:57 - fix poker platform integration
+2025-12-23T11:21:11 - update bot logic
+2025-12-24T22:32:56 - add bluff frequency tuning
+2025-12-24T09:06:40 - add arena evaluation
+2025-12-26T17:46:23 - fix leak detection
+2025-12-26T18:37:21 - optimize memory usage
+2025-12-27T16:36:26 - improve pruning
+2025-12-27T13:14:52 - clean up code
+2025-12-27T12:23:42 - improve inference speed
+2025-12-27T11:49:12 - update raise logic
+2025-12-28T23:27:08 - improve GTO convergence
+2025-12-28T09:30:38 - fix bet sizing encoding
+2025-12-28T10:57:45 - fix poker platform integration
+2025-12-29T15:39:59 - update search depth
+2025-12-29T23:14:11 - fix distributed training sync
+2025-12-29T17:48:16 - fix bankroll tracking
+2025-12-30T23:43:42 - update bot logic
+2025-12-30T21:33:53 - fix poker platform integration
+2025-12-31T12:17:34 - improve neural network
+2025-12-31T17:29:49 - add preflop range support
+2025-12-31T22:39:13 - improve strategy computation
+2026-01-01T22:46:52 - update raise logic
+2026-01-01T20:37:35 - improve opponent modeling
+2026-01-01T21:39:31 - add arena evaluation
+2026-01-01T12:21:31 - add variant support
+2026-01-02T12:24:02 - add model comparison
+2026-01-02T10:03:24 - fix checkpoint loading
+2026-01-03T11:56:30 - update self-play worker
+2026-01-03T11:42:00 - fix batch normalization
+2026-01-03T10:41:28 - fix learning rate schedule
+2026-01-04T16:02:44 - minor fixes
+2026-01-04T15:13:27 - improve strategy computation
+2026-01-04T14:14:52 - add arena evaluation
+2026-01-04T18:05:18 - improve data pipeline
+2026-01-04T11:11:53 - add arena evaluation
+2026-01-04T18:06:31 - bug fixes
+2026-01-04T09:19:04 - fix edge case in search
+2026-01-05T12:17:36 - fix fold threshold
+2026-01-05T17:48:31 - add arena evaluation
+2026-01-05T13:15:25 - fix tensor shapes
+2026-01-05T10:42:04 - improve neural network
+2026-01-05T09:50:46 - update training loop
+2026-01-05T09:14:59 - update subgame solver
+2026-01-05T22:43:55 - minor fixes
+2026-01-06T18:25:21 - fix clock management
+2026-01-06T21:26:36 - improve MCCFR iterations
+2026-01-06T09:08:51 - fix tensor shapes
+2026-01-06T09:32:39 - add tests
+2026-01-06T16:05:18 - clean up code
+2026-01-07T18:11:03 - improve strategy computation
+2026-01-07T15:51:40 - add variant support
+2026-01-07T22:21:23 - update CFR solver parameters
+2026-01-07T15:36:00 - add temperature scheduling
+2026-01-08T17:12:22 - add position evaluation
+2026-01-08T16:58:39 - update value network
+2026-01-08T23:15:56 - add preflop range support
+2026-01-08T09:01:48 - fix checkpoint loading
+2026-01-09T17:27:49 - update docs
+2026-01-09T12:38:43 - update EV calculation
+2026-01-09T23:50:59 - fix win rate tracking
+2026-01-09T20:03:03 - add position evaluation
+2026-01-09T13:27:22 - update arena scoring
+2026-01-10T17:17:18 - update bot logic
+2026-01-11T20:07:08 - update arena scoring
+2026-01-11T18:22:43 - fix tensor shapes
+2026-01-11T14:10:36 - clean up code
+2026-01-11T12:53:00 - fix action space encoding
+2026-01-11T22:42:47 - improve data pipeline
+2026-01-11T23:25:52 - refactor network architecture
+2026-01-12T20:02:52 - fix win rate tracking
+2026-01-12T14:35:13 - performance improvements
+2026-01-13T20:44:03 - code cleanup
+2026-01-13T17:08:15 - add data augmentation
+2026-01-13T20:20:19 - improve neural network
+2026-01-14T18:05:00 - fix tests
+2026-01-14T12:30:14 - update config
+2026-01-15T15:19:56 - tune hyperparameters
+2026-01-15T16:59:39 - fix leak detection
+2026-01-15T12:12:13 - fix exploitability calc
+2026-01-17T20:40:49 - fix information set tracking
+2026-01-17T10:58:25 - fix all-in detection
+2026-01-17T11:15:23 - update value network
+2026-01-17T17:43:22 - fix policy head
+2026-01-17T15:07:57 - improve data pipeline
+2026-01-18T16:41:49 - improve opponent modeling
+2026-01-18T20:53:17 - fix tests
+2026-01-18T15:19:26 - update API calls
+2026-01-18T13:48:07 - improve session management
+2026-01-19T17:39:28 - update training config
+2026-01-19T13:23:39 - fix tensor shapes
+2026-01-19T20:23:02 - update range analysis
+2026-01-19T22:13:27 - fix poker platform integration
+2026-01-19T22:32:33 - update raise logic
+2026-01-20T18:23:20 - add pot odds calculation
+2026-01-20T18:20:09 - fix win rate tracking
+2026-01-20T15:57:05 - fix policy head
+2026-01-20T09:46:24 - refactor game loop
+2026-01-21T23:19:20 - bug fixes
+2026-01-21T10:11:45 - update raise logic
+2026-01-21T11:04:42 - add model comparison
+2026-01-21T09:57:49 - add pot odds calculation
+2026-01-21T14:57:39 - update search depth
+2026-01-22T22:51:17 - fix action space encoding
+2026-01-22T22:28:45 - add reconnection logic
+2026-01-22T14:56:19 - update subgame solver
+2026-01-23T15:29:18 - fix edge case in search
+2026-01-23T22:36:37 - fix edge case in search
+2026-01-23T21:15:07 - code cleanup
+2026-01-23T18:11:49 - refactor encoding module
+2026-01-23T17:02:33 - improve data pipeline
+2026-01-23T20:44:06 - add checkpoint saving
+2026-01-24T19:46:05 - update MCCFR exploration
+2026-01-24T15:12:37 - update training config
+2026-01-24T18:27:10 - performance improvements
+2026-01-24T10:36:32 - add preflop range support
+2026-01-25T21:21:33 - improve strategy computation
+2026-01-25T17:42:01 - fix clock management
+2026-01-25T16:38:21 - improve postflop play
+2026-01-25T11:16:04 - update training loop
+2026-01-26T12:06:48 - fix node expansion
+2026-01-26T20:26:28 - fix time management
+2026-01-26T13:58:07 - add temperature scheduling
+2026-01-26T16:35:25 - fix hand evaluation bug
+2026-01-26T09:47:48 - add bluff frequency tuning
+2026-01-26T12:43:40 - update API calls
+2026-01-27T13:16:02 - improve postflop play
+2026-01-27T14:04:42 - add preflop range support
+2026-01-27T23:27:55 - fix time management
+2026-01-27T12:38:14 - code cleanup
+2026-01-28T11:53:18 - update MCCFR exploration
+2026-01-28T11:33:22 - add checkpoint saving
+2026-01-28T22:55:56 - fix UCB formula
+2026-01-28T16:55:47 - update config
+2026-01-28T20:30:06 - tune hyperparameters
+2026-01-28T09:16:43 - add position evaluation
+2026-01-29T10:37:35 - improve curriculum scheduling
+2026-01-29T10:42:19 - fix exploitability calc
+2026-01-29T14:50:55 - fix edge case in search
+2026-01-29T12:18:11 - improve GTO convergence
+2026-01-30T13:36:53 - fix win rate tracking
+2026-01-30T18:59:16 - fix node expansion
+2026-01-30T21:34:22 - fix tensor shapes
+2026-01-31T11:36:24 - fix learning rate schedule
+2026-01-31T20:09:31 - update dirichlet noise
+2026-01-31T21:35:53 - fix exploitability calc
+2026-01-31T12:07:45 - update hand formatting
+2026-01-31T12:32:33 - update config
+2026-01-31T18:24:54 - update API calls
+2026-02-01T19:20:41 - improve GTO convergence
+2026-02-01T12:06:34 - improve neural network
+2026-02-01T21:20:36 - add preflop range support
+2026-02-02T12:29:18 - improve opponent modeling
+2026-02-02T18:20:07 - add reconnection logic
+2026-02-02T14:49:55 - add bluff frequency tuning
+2026-02-02T09:22:59 - fix batch normalization
+2026-02-03T19:48:19 - fix information set tracking
+2026-02-03T21:18:19 - clean up code
+2026-02-04T18:42:07 - performance improvements
+2026-02-04T19:41:11 - improve opponent modeling
+2026-02-04T10:24:20 - add hand analysis
+2026-02-05T09:37:39 - fix bet sizing encoding
+2026-02-05T09:04:12 - add replay buffer
+2026-02-05T14:21:45 - fix all-in detection
+2026-02-05T16:29:33 - improve strategy computation
+2026-02-06T18:30:30 - update dirichlet noise
+2026-02-06T15:09:28 - fix leak detection
+2026-02-08T19:49:01 - update training config
+2026-02-08T20:22:21 - improve session management
+2026-02-09T11:54:02 - improve postflop play
+2026-02-09T11:12:32 - update dirichlet noise
+2026-02-09T19:27:42 - update subgame solver
+2026-02-09T18:46:47 - update bot logic
+2026-02-09T21:12:12 - refactor trainer
+2026-02-09T14:24:34 - update arena scoring
+2026-02-10T16:36:55 - improve inference speed
+2026-02-10T22:55:02 - add variant support
+2026-02-10T21:39:57 - update dependencies
+2026-02-10T14:54:02 - update requirements
+2026-02-11T13:27:19 - improve action selection
+2026-02-11T14:33:00 - fix timeout handling
+2026-02-11T12:30:29 - add tests
